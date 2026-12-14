@@ -1,130 +1,65 @@
-# Climate Scenario Extraction Pipeline
+# Scenario use in climate research: dataset and code
 
-> Multi-agent LLM pipeline that extracts scenario-to-output pairs from the peer-reviewed
-> climate literature, released with the dataset and audit tables behind our manuscript
-> (under review) on how that evidence base compares with the AR6 Scenarios Database and
-> with national net-zero pledges.
+Dataset of scenario use in published climate research and the code that produced and analyzed it. The dataset covers 39967 papers published from 2000 to 2025, of which 20398 run forward-looking scenarios, and records 64214 scenarios, each with a sentence quoted from the paper that defines it.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](#license)
+## Dataset
 
----
-
-## The dataset in one paragraph
-
-`data/climate_scenarios_dataset.xlsx` holds **42828 candidate scenario-output pairs**, one row
-per candidate, carrying the full three-model debate trail. Of these, **22404 entered the
-two-round debate** and **19502 passed it**, drawn from **10789 of 32726 screened papers**.
-**13514** of the validated pairs carry an explicit AR6 C1 to C8 label.
-
-Filter the released table exactly as the analysis does:
-
-```python
-import pandas as pd
-df = pd.read_excel("data/climate_scenarios_dataset.xlsx")
-outcome = df["Debate Outcome"].fillna("")
-valid = df[outcome.str.contains("VALID", case=False)
-           & ~outcome.str.contains("INVALID", case=False)]   # 19502 rows
-```
-
-The `~contains("INVALID")` half is **not optional**. `"INVALID SCENARIO"` contains `"VALID"` as
-a substring, so a containment test alone admits the 2902 rejected rows and inflates every
-downstream count. An earlier release of this README reported those inflated figures.
-
----
-
-## Layout
-
-```
-pipeline/     the extraction pipeline that produced the dataset
-  harvest_papers.py        harvesting from WoS, OpenAlex, PubMed, Semantic Scholar, arXiv
-  extract_scenarios.py     13 expert prompts, three-model debate, retrieval-grounded auto-fix
-  export_results.py        per-paper JSON to the flat released table
-
-data/
-  climate_scenarios_dataset.xlsx   the released table
-  analysis_outputs/                derived and audit tables behind each figure and number
-  policy/                          national pledges and the audited sector-plan screen
-```
-
-## Derived tables
-
-Analysis and figure-drawing code is not part of this release. Every derived and audit
-table the manuscript relies on is shipped ready-made under `data/analysis_outputs/` and
-`data/policy/`, and the filter snippet above reproduces the validated subset the analysis
-starts from. `publication_year_overrides_0731.csv` records the manually verified
-first-online-year corrections used by the temporal results.
-
-## Running the extraction pipeline
-
-The pipeline calls three commercial APIs. **No key of ours is stored in this repository**, and
-none is needed to reproduce the numbers, only to re-run extraction from PDFs.
-
-Copy the template and fill in your own values:
-
-```bash
-cp .env.example .env
-$EDITOR .env          # paste your keys, set PDF_CORPUS_DIR
-python pipeline/extract_scenarios.py
-```
-
-Or export the same names as environment variables instead of using a file. The three keys and
-the PDF directory are required; every other setting in `.env.example` has a working default.
-
-| Setting | What it is for |
+| File | Content |
 |---|---|
-| `OPENAI_API_KEY` | extraction, screening, auto-fix, and debate panel member 1 |
-| `GEMINI_API_KEY` | debate panel member 2 |
-| `KIMI_API_KEY` | debate panel member 3 |
-| `PDF_CORPUS_DIR` | any directory of PDFs, e.g. a Zotero storage folder or `harvest_papers.py` output |
+| `data/climate_scenarios_dataset.xlsx` | Workbook with one row per paper (sheet `papers`), one row per scenario (sheet `scenarios`) and a description of the columns (sheet `columns`) |
+| `data/scenario_records.jsonl.gz` | The same records as one JSON object per paper, with every reported output and its quoted sentence; this is the input of the analysis scripts |
+| `data/target_labels/` | Policy-target labels of the 9329 scenarios of mitigation studies |
 
-If a required setting is missing the script stops immediately and names it, rather than
-failing later with an authentication error. `.env` is git-ignored; `.env.example` is not.
+Every value is read from the paper. A field that the paper does not state is empty. `data/README.md` describes the fields.
 
-Per PDF the pipeline runs title-and-abstract screening, routing to one of 13 IPCC-aligned
-expert prompts, paragraph-level retrieval-augmented extraction of five fields per candidate,
-a two-round debate across the three models, and a retrieval-grounded auto-fix that regenerates
-only the fields the panel flagged.
+## Code
 
-Some expert prompts inside `pipeline/` are written in Chinese. They are functional inputs
-rather than comments, and translating them would change extraction behaviour, so they are
-released as run.
+| Folder | Step | Files |
+|---|---|---|
+| `supplement/` | Second search: list the articles that name an RCP or SSP in OpenAlex and mark those already in the corpus | `list_candidates.py`, `match_to_corpus.py` |
+| `extraction/` | Prepare the full text of each paper for reading, the instruction sheet given to both reading models, and the program check of the records (fields present, every quotation found in the text read) | `build_reading_packs.py`, `instruction_sheet.md`, `check_records.py` |
+| `debate/` | For papers on which the two readings differ: ruling by each of three further models, which see the two records without the names of the models that wrote them, and the majority of the three rulings | `judge.py`, `majority.py` |
+| `target_labels/` | Labelling of the scenarios of mitigation studies by policy target, with a program check of the copied evidence | `make_batches.py`, `INSTRUCTIONS.md`, `check_labels.py` |
+| `analysis/` | Tables, statistics and figures | see below |
 
-## Policy data
+## Reproducing the analysis
 
-`data/policy/` carries the top-down side of the comparison. `national_pledges.csv` audits the
-63 entries in the earlier compilation and marks the 61 current targets retained after the
-July 2026 status review. Target selection prioritises law over a policy document, declaration
-or pledge, and proposed/discussion status. `own_pledge_shares.csv` reports the full 33-economy
-Custom-family comparison underlying Supplementary Fig. S7c; `data/analysis_outputs/custom_netzero_by_country.csv`
-adds the corresponding unique-file counts used in Supplementary Table S14. For the sector screen (Supplementary Fig. S8),
-`sector_plan_directional_screen.csv` contains the 37 economy–sector records retained from the
-99-record legacy workbook after requiring a current quantified 2030 milestone and at least one
-interpretable comparison with the selected sector reference;
-`sector_plan_exclusion_log.csv` records why the other 62 were omitted, and
-`sector_plan_benchmarks.csv` preserves the published benchmark definitions and sources. The
-three directional outcomes are an analyst-coded screen, not IPCC C1–C8 categories, modeled
-warming outcomes, or ratings produced by IEA, IPCC or the Climate Action Tracker.
+Python 3.10 or later and `pip install -r requirements.txt`. Download the ND-GAIN country index as described in `data/README.md`, then run from the repository root in this order.
 
-## Known limitations
+```
+python analysis/build_tables.py          # records -> one table per paper and per scenario
+python analysis/locate.py                # study location -> country or region, map position
+python analysis/sectors.py               # sector tags
+python analysis/merge_target_labels.py   # policy-target labels of mitigation scenarios
+python analysis/fig1_spatiotemporal.py
+python analysis/fig2_sectors.py
+python analysis/fig3_target_world.py
+python analysis/fig4_gaps.py
+python analysis/figS_workflow.py         # workflow chart
+python analysis/figS2_validation.py
+python analysis/numbers_all.py           # scenario generations, countries, study types
+python analysis/numbers_target_world.py  # policy targets in mitigation studies
+python analysis/numbers_target_more.py   # pledge timing, global and national studies, time horizons, outcomes
+python analysis/numbers_extra.py         # use and wording of the highest forcing level, emitting sectors
+python analysis/numbers_disc.py          # scenario families by country, vulnerability thirds, health studies
+python analysis/numbers_disc2.py         # end years, periods, least-studied vulnerable countries
+python analysis/si_tables.py             # numbers behind the supplementary tables
+python analysis/export_excel.py          # writes the workbook from the records
+```
 
-- Country mapping resolves free-text study locations against a Natural Earth alias table.
-  Regional strings that collide with real ISO3 codes need explicit handling; `north america`
-  collides with Namibia's `NAM` and is filtered before mapping.
-- Net-zero years stated as never reaching net zero are stored as a 2110 sentinel and must be
-  excluded before any median is taken.
-- Carbon budgets are retained only when a value is explicitly tied to a carbon-mass unit or is
-  the sole scalar/range in the dedicated budget field. The loose AR6-category cross-check is
-  released as an audit flag and does not delete observations from Supplementary Fig. S7a.
-- `Study Location` identifies the geography of an output, not ownership of the accompanying
-  pathway. The manuscript's timing comparison (Figure 3) is therefore an evidence-policy comparison rather than
-  a national compliance estimate.
-- Recall is not measured. Every metric describes the quality of extracted pairs, not the
-  fraction of in-corpus pairs that were found.
+Intermediate tables are written to `work/` and figures to `figures/`.
 
-## Citation
+## Models
 
-Manuscript under review. Please cite this repository until the paper appears.
+The two readings were made with Claude Opus 5.5 (Anthropic) and GPT-6.2 Astra run through Codex (OpenAI), and the debate was judged by DeepSeek-V4.1-Flash, Qwen3.8-Flash and GLM-5.3-FlashX. `debate/judge.py` calls an OpenAI-compatible chat endpoint. Set `LLM_BASE_URL` and `LLM_API_KEY` in the environment. No key is stored in this repository.
+
+## Rules that the code enforces
+
+- Every value in a record is read from the paper. A field that the paper does not state stays empty.
+- Every quotation is checked by program against the text that the model read (`extraction/check_records.py`).
+- A scenario is labelled as a policy-target scenario only when the label is supported by words copied from its record (`target_labels/check_labels.py`).
+- Policy targets and sector milestones are drawn on the figures as reference lines and are never written into a record.
 
 ## License
 
-MIT. See `LICENSE`.
+MIT (see `LICENSE`). The quoted sentences remain the work of the authors of the cited papers and are reproduced for identification of the scenarios.

@@ -1,0 +1,769 @@
+P600.0	OTHER	T	-
+P601.0	BASE	E	-
+P601.1	BASE	N	-
+P601.2	NZ	N	100% renewables and zero CO2 emission in the year 2030
+P602.0	OTHER	-	-
+P602.1	OTHER	-	-
+P602.2	OTHER	-	-
+P602.3	BASE	-	-
+P602.4	OTHER	-	-
+P602.5	OTHER	-	-
+P602.6	OTHER	-	-
+P602.7	OTHER	-	-
+P602.8	OTHER	-	-
+P602.9	BASE	-	-
+P602.10	BASE	E	-
+P602.11	BASE	E,N	-
+P603.0	OTHER	T	-
+P603.1	OTHER	E	-
+P603.2	NDC	T	US INDC path fixed
+P603.3	NDC	T,J	US and China INDC-based paths fixed
+P604.0	OTHER	T	-
+P604.1	OTHER	-	-
+P604.2	OTHER	-	-
+P604.3	OTHER	-	-
+P604.4	OTHER	T	-
+P605.0	BASE	T,E	-
+P605.1	NDC	E	meet their Paris Agreement targets
+P606.0	BASE	L,R	-
+P606.1	POL	L,R	Post-June-2022 regulation: 15% non-cut
+P606.2	OTHER	R	-
+P606.3	OTHER	R	-
+P607.0	T2	E	breaking down the 2-degree carbon budget
+P608.0	BASE	H	-
+P608.1	OTHER	H	-
+P608.2	OTHER	-	-
+P608.3	OTHER	O	-
+P608.4	OTHER	O	-
+P608.5	OTHER	-	-
+P608.6	OTHER	H	-
+P608.7	OTHER	H	-
+P608.8	OTHER	H	-
+P608.9	OTHER	-	-
+P609.0	T2	E,C	warming: 2°C | outputs: bioenergy-induced
+P609.1	OTHER	-	-
+P609.2	OTHER	-	-
+P610.0	OTHER	E,N	-
+P610.1	OTHER	E	-
+P610.2	OTHER	E	-
+P611.0	BASE	E	-
+P611.1	OTHER	E	-
+P611.2	POL	E	based on the industry strategy to 2030
+P612.0	T15	N	limiting warming to 1.5 °C with no or limited overshoot
+P612.1	OTHER	-	-
+P612.2	T2	-	limiting warming to 2 °C
+P612.3	OTHER	N	-
+P613.0	OTHER	R	-
+P613.1	OTHER	R	-
+P613.2	OTHER	R	-
+P613.3	OTHER	-	-
+P613.4	OTHER	-	-
+P613.5	OTHER	-	-
+P613.6	OTHER	R	-
+P613.7	OTHER	R	-
+P613.8	OTHER	R	-
+P614.0	BASE	-	-
+P614.1	OTHER	-	-
+P614.2	OTHER	-	-
+P614.3	OTHER	-	-
+P614.4	OTHER	-	-
+P614.5	OTHER	-	-
+P614.6	OTHER	E,L,T	-
+P614.7	OTHER	L,E,T	-
+P614.8	OTHER	R,E,T	-
+P614.9	OTHER	R,E,T	-
+P614.10	OTHER	L,T	-
+P614.11	OTHER	-	-
+P615.0	BASE	-	-
+P615.1	T2	E	stabilise at 450 ppm CO2-eq by 2100, max 2 °C
+P615.2	T2	-	warming: 2 °C
+P616.0	OTHER	J	-
+P617.0	OTHER	C,T	-
+P617.1	OTHER	E,C	-
+P617.2	OTHER	-	-
+P617.3	OTHER	-	-
+P617.4	OTHER	-	-
+P617.5	OTHER	-	-
+P618.0	BASE	E,T	-
+P618.1	OTHER	J	-
+P618.2	OTHER	C	-
+P618.3	OTHER	C	-
+P618.4	OTHER	C	-
+P618.5	OTHER	C	-
+P618.6	OTHER	C	-
+P618.7	OTHER	C	-
+P618.8	OTHER	C	-
+P618.9	OTHER	C	-
+P619.0	LOWF	T	-
+P619.1	OTHER	T	-
+P620.0	BASE	E	-
+P620.1	OTHER	E	-
+P620.2	OTHER	E	-
+P621.0	BASE	-	-
+P621.1	T2	H	Mitigation consistent with >66% chance below 2 °C
+P621.2	T2	H	2 °C mitigation plus 15% LPG stove
+P621.3	T2	H	2 °C mitigation plus maximum feasible reduction
+P621.4	T2	H	2 °C mitigation, maximum feasible reduction
+P622.0	NZ	-	Zero emissions by 2040 via solar PV and wind
+P622.1	NZ	-	Zero emissions by 2040 via solar PV and wind
+P622.2	LOWF	-	-
+P622.3	LOWF	-	-
+P622.4	OTHER	-	-
+P622.5	OTHER	-	-
+P622.6	OTHER	-	-
+P622.7	OTHER	-	-
+P623.0	BASE	-	-
+P623.1	NDC	-	NDC pledges to 2030
+P623.2	T2	C	Stringent pathway reaching the 2 °C target
+P623.3	T15	C	Most stringent pathway reaching 1.5 °C
+P624.0	BASE	T	-
+P624.1	NDC	-	2030 NDC commitments
+P624.2	NZ	-	Fulfilment of net-zero pledges
+P625.0	T2	N	carbon constraint compatible with 2°C
+P625.1	T2	N	carbon constraint compatible with 2°C
+P625.2	BASE	N	-
+P625.3	BASE	N	-
+P625.4	OTHER	-	-
+P625.5	OTHER	C	-
+P626.0	BASE	J	-
+P626.1	OTHER	J	-
+P626.2	OTHER	J	-
+P626.3	OTHER	-	-
+P626.4	OTHER	-	-
+P626.5	OTHER	-	-
+P626.6	OTHER	E	-
+P626.7	OTHER	-	-
+P627.0	LOWF	-	-
+P627.1	LOWF	-	-
+P627.2	OTHER	-	-
+P627.3	OTHER	-	-
+P627.4	OTHER	-	-
+P628.0	OTHER	-	-
+P628.1	OTHER	-	-
+P628.2	OTHER	-	-
+P628.3	OTHER	-	-
+P629.0	BASE	C	-
+P629.1	OTHER	C	-
+P629.2	BASE	C	-
+P629.3	OTHER	C	-
+P630.0	OTHER	-	-
+P630.1	OTHER	-	-
+P630.2	OTHER	-	-
+P630.3	OTHER	-	-
+P630.4	OTHER	-	-
+P630.5	OTHER	-	-
+P630.6	OTHER	-	-
+P631.0	LOWF	C	-
+P631.1	OTHER	-	-
+P631.2	OTHER	-	-
+P632.0	BASE	E	-
+P632.1	OTHER	-	-
+P632.2	NZ	E	Balanced Net Zero pathway
+P632.3	OTHER	-	-
+P632.4	OTHER	-	-
+P632.5	OTHER	-	-
+P632.6	OTHER	-	-
+P632.7	NZ	E	Balanced Net Zero pathway
+P632.8	OTHER	-	-
+P632.9	NZ	E	Balanced Net Zero pathway
+P633.0	BASE	-	-
+P633.1	OTHER	N	-
+P633.2	OTHER	N	-
+P633.3	OTHER	-	-
+P633.4	OTHER	-	-
+P634.0	T2	-	warming: <2 °C by 2100
+P634.1	T2	L	warming: <2 °C by 2100
+P634.2	T2	-	warming: <2 °C by 2100
+P634.3	T2	-	warming: <2 °C by 2100
+P634.4	T2	-	warming: <2 °C by 2100
+P634.5	BASE	-	-
+P634.6	BASE	L	-
+P634.7	BASE	-	-
+P634.8	BASE	-	-
+P634.9	BASE	-	-
+P635.0	T15	O	below 1.5 ◦C above the pre-ind
+P635.1	T15	-	below 1.5 ◦C above the pre-ind
+P635.2	T15	-	below 1.5 ◦C above the pre-ind
+P635.3	T15	-	below 1.5 ◦C above the pre-ind
+P635.4	OTHER	O	-
+P636.0	OTHER	L	-
+P636.1	OTHER	L	-
+P636.2	OTHER	E	-
+P637.0	OTHER	E	-
+P637.1	OTHER	E	-
+P637.2	OTHER	E	-
+P637.3	NDC	E	each country applies its economy-wide NDC target
+P637.4	BASE	E	-
+P638.0	BASE	-	-
+P638.1	OTHER	E,L	-
+P638.2	OTHER	-	-
+P638.3	OTHER	-	-
+P639.0	OTHER	-	-
+P639.1	OTHER	-	-
+P639.2	OTHER	-	-
+P639.3	BASE	-	-
+P640.0	BASE	E,T	-
+P640.1	BASE	E,T	-
+P640.2	OTHER	T,E	-
+P641.0	OTHER	E,N	-
+P641.1	OTHER	E	-
+P642.0	OTHER	J,E	-
+P642.1	OTHER	J,E	-
+P643.0	BASE	C	-
+P643.1	NDC	E	25% RE share by 2035 in the NDC-specified generation ratio
+P643.2	OTHER	C	-
+P643.3	OTHER	C	-
+P644.0	BASE	E	-
+P644.1	OTHER	-	-
+P644.2	OTHER	E	-
+P644.3	OTHER	E,N	-
+P645.0	OTHER	N	-
+P646.0	LOWF	C	-
+P646.1	OTHER	C	-
+P646.2	OTHER	C	-
+P646.3	OTHER	C	-
+P646.4	OTHER	C	-
+P646.5	OTHER	C	-
+P646.6	OTHER	-	-
+P646.7	OTHER	-	-
+P646.8	OTHER	-	-
+P646.9	OTHER	-	-
+P647.0	OTHER	C	-
+P647.1	OTHER	C	-
+P647.2	OTHER	-	-
+P648.0	BASE	-	-
+P648.1	OTHER	O,E	-
+P649.0	OTHER	E	-
+P649.1	OTHER	-	-
+P649.2	OTHER	-	-
+P649.3	OTHER	E	-
+P649.4	OTHER	E	-
+P650.0	OTHER	C	-
+P650.1	T15,NDC	C	Malaysia's COP21/COP22 emission reduction proposals with a 1.5 °C cap
+P651.0	T15	-	Scenarios limit warming to 1.5 °C in 2100 with greater than 50% likelihood
+P651.1	T15	-	return warming to 1.5 °C in 2100 with greater than 50% likelihood
+P651.2	T2	-	limit peak warming to 2 °C throughout the 21st century
+P651.3	T2	-	limit warming to 2 °C throughout the 21st century
+P651.4	OTHER	-	-
+P651.5	OTHER	-	-
+P651.6	OTHER	-	-
+P651.7	OTHER	-	-
+P652.0	BASE	-	-
+P652.1	OTHER	N	-
+P652.2	OTHER	N	-
+P652.3	OTHER	N	-
+P653.0	OTHER	T	-
+P653.1	BASE	-	-
+P653.2	OTHER	-	-
+P653.3	OTHER	-	-
+P653.4	OTHER	L	-
+P654.0	BASE	-	-
+P654.1	OTHER	T	-
+P654.2	OTHER	-	-
+P654.3	OTHER	E	-
+P654.4	OTHER	-	-
+P654.5	OTHER	E	-
+P654.6	OTHER	T	-
+P654.7	OTHER	T	-
+P655.0	OTHER	T	-
+P655.1	OTHER	-	-
+P655.2	BASE	T	-
+P655.3	OTHER	-	-
+P655.4	OTHER	-	-
+P655.5	OTHER	-	-
+P656.0	OTHER	T	-
+P656.1	OTHER	T	-
+P657.0	NDC	-	Energy policies adopted as of early 2014 plus announced commitments
+P657.1	T2	C	Emissions trajectory consistent with 2 °C
+P658.0	LOWF	-	-
+P658.1	OTHER	-	-
+P658.2	OTHER	-	-
+P658.3	OTHER	E	-
+P658.4	OTHER	-	-
+P658.5	OTHER	-	-
+P658.6	OTHER	-	-
+P658.7	OTHER	-	-
+P658.8	OTHER	E	-
+P658.9	OTHER	-	-
+P659.0	NZ	T	netzero: 2050 CO2 global
+P659.1	NZ	T	netzero: 2050 CO2 global
+P659.2	NZ	T	netzero: 2050 CO2 global
+P659.3	NZ	T	netzero: 2050 CO2 global
+P660.0	OTHER	-	-
+P660.1	OTHER	T	-
+P660.2	OTHER	T	-
+P660.3	OTHER	-	-
+P660.4	OTHER	T	-
+P660.5	OTHER	T	-
+P660.6	OTHER	-	-
+P660.7	OTHER	T	-
+P660.8	OTHER	T	-
+P661.0	OTHER	T	-
+P661.1	OTHER	T	-
+P662.0	BASE	C	-
+P662.1	OTHER	C	-
+P663.0	BASE	E	-
+P663.1	OTHER	E	-
+P663.2	OTHER	E	-
+P663.3	OTHER	E	-
+P663.4	OTHER	E	-
+P664.0	OTHER	E	-
+P664.1	OTHER	E	-
+P664.2	OTHER	E	-
+P664.3	OTHER	E	-
+P665.0	BASE	E	-
+P665.1	NZ	E	representing a net-zero (NET) scenario
+P666.0	T15	O	limit warming to 1.5 °C by 2050
+P667.0	OTHER	-	-
+P667.1	T2	-	SSP2 with warming limited to 2.0 °C
+P667.2	T15	-	SSP2 with warming limited to 1.5 °C
+P668.0	OTHER	E,N	-
+P669.0	OTHER	T	-
+P670.0	POL	-	Swiss renewable target of 45 TWh by 2050
+P670.1	BASE	C	-
+P671.0	BASE	E,J	-
+P671.1	OTHER	E,L,J	-
+P672.0	LOWF	-	-
+P672.1	OTHER	-	-
+P672.2	OTHER	-	-
+P672.3	OTHER	-	-
+P672.4	T2	T	with a 2-degree temperature-anomaly setpoint
+P672.5	T15	T	with a 1.5-degree temperature-anomaly setpoint
+P673.0	BASE	-	-
+P673.1	BASE	N	-
+P673.2	BASE	N,J	-
+P673.3	OTHER	-	-
+P673.4	OTHER	J	-
+P673.5	OTHER	N	-
+P673.6	OTHER	-	-
+P674.0	BASE	-	-
+P674.1	OTHER	E,T	-
+P674.2	OTHER	E,T	-
+P674.3	OTHER	E,T	-
+P674.4	OTHER	E,T	-
+P675.0	BASE	E	-
+P675.1	OTHER	N	-
+P676.0	OTHER	-	-
+P676.1	OTHER	-	-
+P676.2	OTHER	-	-
+P676.3	OTHER	H	-
+P676.4	OTHER	H	-
+P676.5	OTHER	-	-
+P676.6	OTHER	E,H	-
+P677.0	BASE	N,C,E	-
+P677.1	OTHER	N	-
+P677.2	T2	N,C	targeting well-below 2 °C warming
+P677.3	T2	-	for the scenario 2 °C are not shown
+P677.4	OTHER	-	-
+P677.5	OTHER	-	-
+P678.0	OTHER	T	-
+P678.1	OTHER	T	-
+P678.2	OTHER	N	-
+P678.3	OTHER	N	-
+P678.4	OTHER	-	-
+P678.5	OTHER	-	-
+P678.6	OTHER	-	-
+P678.7	OTHER	-	-
+P678.8	OTHER	-	-
+P679.0	OTHER	-	-
+P680.0	OTHER	-	-
+P680.1	OTHER	N	-
+P680.2	OTHER	-	-
+P680.3	OTHER	-	-
+P681.0	BASE	N	-
+P681.1	OTHER	-	-
+P681.2	OTHER	-	-
+P681.3	T2	N	described as a 2 °C target scenario
+P681.4	OTHER	-	-
+P681.5	OTHER	-	-
+P682.0	OTHER	T	-
+P682.1	OTHER	T	-
+P683.0	OTHER	N	-
+P683.1	OTHER	N	-
+P683.2	OTHER	N	-
+P683.3	OTHER	N	-
+P683.4	OTHER	N	-
+P683.5	OTHER	N	-
+P683.6	OTHER	N	-
+P683.7	OTHER	N	-
+P683.8	OTHER	N	-
+P683.9	OTHER	N	-
+P684.0	OTHER	-	-
+P684.1	OTHER	-	-
+P685.0	T2	E	likely below 2°C, with carbon prices and BECCS
+P685.1	BASE	E	-
+P685.2	OTHER	E	-
+P685.3	OTHER	E	-
+P686.0	BASE	-	-
+P686.1	OTHER	N	-
+P686.2	T15	-	Pathway compatible with 1.5 °C, 650 Gt CO2 budget
+P686.3	T15	N	warming: 1.5 °C target | outputs: energy demand
+P687.0	OTHER	E	-
+P687.1	OTHER	E	-
+P687.2	OTHER	E	-
+P687.3	BASE	E	-
+P687.4	OTHER	E	-
+P687.5	OTHER	E	-
+P687.6	OTHER	E	-
+P687.7	OTHER	E	-
+P688.0	T2	-	warming: 2 °C | outputs:
+P688.1	T2	-	warming: 2 °C | outputs:
+P688.2	T2	-	warming: 2 °C | outputs:
+P688.3	T2	-	warming: 2 °C | outputs:
+P688.4	OTHER	-	-
+P688.5	OTHER	-	-
+P688.6	OTHER	-	-
+P688.7	OTHER	-	-
+P688.8	BASE	-	-
+P688.9	BASE	-	-
+P688.10	BASE	-	-
+P689.0	NZ	C,J	netzero: 2050 CO2 Switzerland
+P689.1	OTHER	J	-
+P689.2	NZ	C,J	netzero: 2050 CO2 Switzerland
+P690.0	BASE	E	-
+P690.1	OTHER	L	-
+P690.2	OTHER	E	-
+P690.3	OTHER	L	-
+P690.4	T2	E	warming: 2 °C target
+P690.5	T2	E	warming: 2 °C target
+P691.0	OTHER	-	-
+P691.1	OTHER	-	-
+P691.2	OTHER	-	-
+P691.3	OTHER	-	-
+P691.4	OTHER	-	-
+P691.5	OTHER	-	-
+P692.0	BASE	-	-
+P692.1	BASE	-	-
+P692.2	OTHER	N,H	-
+P692.3	BASE	-	-
+P692.4	BASE	-	-
+P692.5	OTHER	N,H,T	-
+P692.6	BASE	-	-
+P692.7	BASE	-	-
+P692.8	OTHER	N,H	-
+P692.9	BASE	-	-
+P692.10	BASE	-	-
+P692.11	OTHER	T,O	-
+P693.0	OTHER	O	-
+P693.1	OTHER	O	-
+P693.2	OTHER	O	-
+P693.3	OTHER	O	-
+P693.4	OTHER	O	-
+P693.5	OTHER	O	-
+P693.6	OTHER	O	-
+P693.7	OTHER	O	-
+P693.8	OTHER	O	-
+P693.9	OTHER	O	-
+P693.10	OTHER	O	-
+P693.11	OTHER	O	-
+P693.12	BASE	O	-
+P693.13	OTHER	O	-
+P693.14	OTHER	O	-
+P693.15	OTHER	O	-
+P693.16	OTHER	O,T	-
+P693.17	OTHER	O,T	-
+P693.18	OTHER	O,T	-
+P693.19	OTHER	O	-
+P694.0	OTHER	-	-
+P694.1	OTHER	-	-
+P694.2	OTHER	-	-
+P694.3	OTHER	-	-
+P694.4	OTHER	-	-
+P695.0	BASE	-	-
+P695.1	OTHER	E	-
+P695.2	OTHER	-	-
+P696.0	OTHER	R	-
+P696.1	OTHER	R	-
+P696.2	OTHER	R	-
+P696.3	OTHER	R	-
+P696.4	OTHER	R	-
+P696.5	OTHER	R	-
+P696.6	OTHER	R	-
+P696.7	POL	R	Limited to countries with forest restoration commitments
+P697.0	OTHER	J	-
+P697.1	OTHER	J	-
+P697.2	OTHER	J	-
+P697.3	OTHER	R	-
+P697.4	OTHER	-	-
+P697.5	OTHER	-	-
+P697.6	OTHER	-	-
+P697.7	OTHER	-	-
+P697.8	OTHER	-	-
+P697.9	OTHER	R	-
+P697.10	OTHER	J,R	-
+P697.11	OTHER	-	-
+P698.0	NDC	-	pledges made in 2009–10 for the Copenhagen accord
+P698.1	NDC	-	pledges made in 2015 for the Paris agreement
+P698.2	T2	-	meet the 2 °C temperature goal at global least costs
+P698.3	T2	E	meet the 2 °C temperature goal at global least costs
+P698.4	T15	E	meet the 1.5 °C temperature goal at global least costs
+P698.5	BASE	-	-
+P699.0	BASE	T	-
+P699.1	OTHER	T	-
+P699.2	POL	T	SB 1383 goal: 40% below 2013 livestock CH4 by 2030
+P700.0	OTHER	L	-
+P700.1	NDC,T2,T15	L,T	GHG emissions reductions by 2030 in line with the NDCs
+P700.2	OTHER	L	-
+P701.0	BASE	-	-
+P701.1	BASE	-	-
+P701.2	LOWF	-	-
+P701.3	OTHER	L	-
+P701.4	OTHER	-	-
+P701.5	OTHER	-	-
+P701.6	OTHER	-	-
+P701.7	OTHER	L	-
+P702.0	BASE	-	-
+P702.1	OTHER	N	-
+P703.0	OTHER	E	-
+P703.1	OTHER	E	-
+P703.2	OTHER	E	-
+P704.0	OTHER	R	-
+P704.1	NZ	R	as if climate neutrality had been established since 2010
+P705.0	BASE	T	-
+P705.1	NDC	T	All countries meet NDC-1 by 2030
+P705.2	NDC	T	All countries meet NDC-1 and continue improving at the same rate
+P705.3	NDC	T	Continued scenario without the USA meeting its NDC-1
+P705.4	NDC	-	All countries meet updated NDC-2 then revert to current trends
+P705.5	NDC	-	All countries meet NDC-2 and continue reductions
+P705.6	NDC	-	NDC-2 continued without the USA
+P705.7	T2	E	66% probability of staying below 2 °C
+P705.8	T2	-	90% probability of staying below 2 °C
+P706.0	OTHER	E	-
+P706.1	OTHER	-	-
+P706.2	OTHER	-	-
+P706.3	OTHER	R	-
+P706.4	OTHER	-	-
+P706.5	OTHER	-	-
+P706.6	BASE	-	-
+P707.0	LOWF	T	-
+P707.1	OTHER	-	-
+P707.2	OTHER	-	-
+P707.3	OTHER	-	-
+P707.4	OTHER	-	-
+P707.5	OTHER	-	-
+P708.0	BASE	E	-
+P708.1	OTHER	E	-
+P708.2	OTHER	E	-
+P709.0	OTHER	T,J	-
+P709.1	OTHER	-	-
+P709.2	OTHER	-	-
+P709.3	OTHER	-	-
+P709.4	OTHER	J	-
+P710.0	BASE	L	-
+P710.1	BASE	L	-
+P710.2	NDC	-	INDC-high (RCP 6.0) - with dispersal
+P710.3	NDC	-	INDC-high (RCP 6.0) - no dispersal
+P710.4	NDC	-	INDC-low (RCP 4.5) - with dispersal
+P710.5	NDC	-	INDC-low (RCP 4.5) - no dispersal
+P710.6	T2	L	RCP 2.6 in the 2080s is a proxy for a 2 °C world
+P710.7	T2	L	RCP 2.6 in the 2080s is a proxy for a 2 °C world
+P711.0	OTHER	T	-
+P711.1	OTHER	T	-
+P711.2	OTHER	T	-
+P711.3	OTHER	T	-
+P711.4	OTHER	T	-
+P711.5	OTHER	T	-
+P712.0	BASE	E	-
+P712.1	OTHER	E,C	-
+P713.0	BASE	-	-
+P713.1	OTHER	L	-
+P713.2	OTHER	L	-
+P714.0	BASE	-	-
+P714.1	OTHER	-	-
+P714.2	T2	-	warming: below 2 °C by 2100
+P714.3	T2	-	warming: below 2 °C by 2100
+P714.4	BASE	-	-
+P714.5	OTHER	L	-
+P714.6	T2	-	warming: below 2 °C by 2100
+P714.7	T2	L	warming: below 2 °C by 2100
+P714.8	BASE	-	-
+P714.9	OTHER	-	-
+P714.10	T2	-	warming: below 2 °C by 2100
+P714.11	T2	-	warming: below 2 °C by 2100
+P715.0	OTHER	-	-
+P715.1	OTHER	-	-
+P715.2	OTHER	-	-
+P715.3	T15	L	SAI limits warming to 1.5 °C under SSP2-4.5
+P715.4	OTHER	L	-
+P715.5	OTHER	L	-
+P715.6	T15	L	SAI limits warming to 1.5 °C under SSP5-3.4-OS
+P715.7	T2	L	SAI limits warming to 2.0 °C under SSP5-3.4-OS
+P715.8	T15	L	SAI from 2020 maintains 1.5 °C under SSP5-8.5
+P715.9	OTHER	L	-
+P715.10	OTHER	L	-
+P716.0	BASE	R	-
+P716.1	OTHER	R	-
+P716.2	OTHER	R	-
+P716.3	OTHER	R	-
+P717.0	BASE	-	-
+P717.1	T15	O	holding temperature at 1.5°C above preindustrial
+P717.2	OTHER	O	-
+P717.3	OTHER	O	-
+P718.0	OTHER	-	-
+P718.1	OTHER	-	-
+P718.2	OTHER	-	-
+P719.0	T15	H	RCP1.9 scenarios likely to avoid 1.5 °C of warming
+P719.1	T2	E,H	warming: 2.0 °C | outputs: Cumulative avoided
+P719.2	OTHER	H	-
+P719.3	BASE	H	-
+P719.4	OTHER	-	-
+P719.5	OTHER	-	-
+P719.6	OTHER	-	-
+P719.7	OTHER	-	-
+P719.8	OTHER	-	-
+P719.9	OTHER	-	-
+P720.0	OTHER	-	-
+P720.1	OTHER	-	-
+P720.2	BASE	-	-
+P720.3	OTHER	-	-
+P720.4	OTHER	-	-
+P720.5	OTHER	L	-
+P720.6	OTHER	L	-
+P720.7	OTHER	L	-
+P720.8	OTHER	-	-
+P720.9	OTHER	-	-
+P720.10	OTHER	-	-
+P720.11	OTHER	-	-
+P720.12	OTHER	L	-
+P720.13	OTHER	-	-
+P720.14	OTHER	L	-
+P720.15	OTHER	L	-
+P721.0	NDC	T	driven by current plans and commitments of countries
+P721.1	OTHER	T,E	-
+P721.2	OTHER	-	-
+P721.3	OTHER	-	-
+P722.0	OTHER	R	-
+P723.0	BASE	J	-
+P723.1	T2	O	constraining warming in 2100 to below 2 °C with a probability of 66%
+P723.2	T15	O	constraining warming to below 1.5 °C with 66% probability
+P724.0	OTHER	-	-
+P724.1	OTHER	-	-
+P724.2	OTHER	E	-
+P724.3	OTHER	E	-
+P725.0	BASE	E	-
+P725.1	OTHER	E	-
+P725.2	OTHER	E	-
+P726.0	BASE	-	-
+P726.1	OTHER	T	-
+P726.2	OTHER	-	-
+P726.3	NZ	T	Strong green recovery reaching net zero by 2050
+P727.0	OTHER	-	-
+P727.1	OTHER	O	-
+P727.2	OTHER	O	-
+P727.3	OTHER	T	-
+P727.4	OTHER	T	-
+P727.5	OTHER	-	-
+P727.6	OTHER	-	-
+P727.7	BASE	-	-
+P727.8	OTHER	T	-
+P728.0	OTHER	E	-
+P728.1	OTHER	E	-
+P728.2	OTHER	L	-
+P728.3	OTHER	L	-
+P729.0	OTHER	E	-
+P729.1	OTHER	E	-
+P729.2	OTHER	E	-
+P729.3	OTHER	E	-
+P729.4	OTHER	E	-
+P729.5	OTHER	E	-
+P730.0	OTHER	E,T	-
+P730.1	OTHER	O	-
+P730.2	OTHER	T	-
+P730.3	OTHER	-	-
+P731.0	OTHER	E	-
+P732.0	BASE	E	-
+P732.1	OTHER	-	-
+P732.2	OTHER	C	-
+P732.3	OTHER	-	-
+P733.0	BASE	R	-
+P733.1	OTHER	R	-
+P733.2	OTHER	E	-
+P734.0	OTHER	C	-
+P734.1	T2	C	well-below 2 ◦C | desc: DICE cost-benefit optimum
+P734.2	T15	C	1.5 ◦C overshoot | desc: DICE cost-benefit optimum
+P735.0	POL	E,N	A primary energy efficiency shock derived from NCCAP goals
+P735.1	POL	E,N	An electricity efficiency shock derived from NCCAP goals
+P735.2	OTHER	E	-
+P735.3	OTHER	-	-
+P735.4	OTHER	E,J	-
+P735.5	OTHER	E,J	-
+P735.6	OTHER	E,J	-
+P735.7	OTHER	E,N	-
+P735.8	NDC	-	One of three measurable INDC electricity-sector goals
+P735.9	NDC	-	One of three measurable INDC electricity-sector goals
+P735.10	NDC	-	One of three measurable INDC electricity-sector goals
+P736.0	BASE	E	-
+P736.1	BASE	E	-
+P736.2	BASE	E	-
+P736.3	T2	N,E	limit warming to less than 2 °C relative to pre-industrial levels
+P736.4	T2	E	limit warming to less than 2 °C relative to pre-industrial levels
+P736.5	T2	N,E	limit warming to less than 2 °C relative to pre-industrial levels
+P737.0	LOWF	N	-
+P737.1	OTHER	N	-
+P738.0	BASE	-	-
+P738.1	T15	O	SR15 1.5 °C scenarios without overshoot paired with BAU counterparts
+P738.2	T15	-	SR15 1.5 °C scenarios with limited overshoot
+P738.3	T15	-	SR15 1.5 °C scenarios overshooting for many years before returning
+P738.4	T2	-	SR15 2 °C scenarios with exceedance probability
+P738.5	T2	-	SR15 2 °C scenarios with exceedance probability 0.34–0.5
+P738.6	OTHER	-	-
+P739.0	BASE	-	-
+P739.1	OTHER	E,C	-
+P739.2	OTHER	E	-
+P739.3	NDC	E,C	Copenhagen pledges extrapolated to 2100
+P739.4	OTHER	C	-
+P739.5	T2	E,C	warming: no more than 2°C
+P740.0	OTHER	-	-
+P740.1	OTHER	-	-
+P740.2	OTHER	-	-
+P740.3	OTHER	-	-
+P740.4	OTHER	L	-
+P740.5	OTHER	-	-
+P741.0	LOWF	N	-
+P741.1	OTHER	-	-
+P741.2	OTHER	N	-
+P742.0	BASE	-	-
+P742.1	OTHER	-	-
+P742.2	OTHER	-	-
+P742.3	POL,NZ	-	Decarbonisation (Fit for 55, 55% cut by 2030, climate neutrality by 2050)
+P742.4	NZ	-	netzero: 2050 unspecified EU
+P742.5	NZ	-	netzero: 2050 unspecified EU
+P743.0	BASE	E	-
+P743.1	OTHER	E	-
+P743.2	OTHER	O	-
+P743.3	OTHER	O	-
+P744.0	OTHER	-	-
+P744.1	BASE	-	-
+P745.0	LOWF	T	-
+P745.1	OTHER	T	-
+P745.2	OTHER	T	-
+P745.3	OTHER	T	-
+P745.4	OTHER	T	-
+P745.5	OTHER	T	-
+P745.6	OTHER	T	-
+P745.7	OTHER	T	-
+P745.8	OTHER	T	-
+P746.0	OTHER	T	-
+P746.1	OTHER	T	-
+P746.2	OTHER	T	-
+P747.0	OTHER	N	-
+P747.1	OTHER	E	-
+P747.2	OTHER	N	-
+P747.3	OTHER	-	-
+P747.4	OTHER	-	-
+P747.5	OTHER	E	-
+P747.6	OTHER	O	-
+P747.7	OTHER	O	-
+P747.8	OTHER	C	-
+P748.0	BASE	R	-
+P748.1	OTHER	R	-
+P748.2	OTHER	E	-
+P748.3	OTHER	-	-
+P748.4	OTHER	O	-
+P748.5	OTHER	-	-
+P749.0	OTHER	E	-
+P749.1	OTHER	N	-
+P749.2	OTHER	-	-
+P749.3	OTHER	-	-
+P749.4	OTHER	N,E	-
+P749.5	OTHER	O	-

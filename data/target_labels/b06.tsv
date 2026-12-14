@@ -1,0 +1,811 @@
+P900.0	OTHER	-	-
+P900.1	OTHER	-	-
+P900.2	OTHER	-	-
+P901.0	OTHER	R	-
+P901.1	OTHER	R	-
+P902.0	OTHER	N	-
+P902.1	BASE	-	-
+P903.0	BASE	L	-
+P903.1	T2	-	calibrated to stay within 2 °C
+P903.2	OTHER	-	-
+P903.3	OTHER	-	-
+P903.4	OTHER	L	-
+P903.5	T2	-	kept aiming for the 2 °C target
+P904.0	T15	E	limiting warming below 1.5°C
+P904.1	T2	E	limiting warming below 2°C
+P904.2	NDC	-	NDC trajectories; 5% GDP growth
+P904.3	NDC	-	NDC trajectories; 6% GDP growth
+P904.4	NDC	-	NDC trajectories; 7% GDP growth
+P904.5	T15,NDC	-	India's 1.5°C-compatible fair-share carbon budget
+P904.6	T15,NDC	-	India's 1.5°C-compatible fair-share carbon budget
+P904.7	T15,NDC	-	India's 1.5°C-compatible fair-share carbon budget
+P904.8	T2,NDC	E	2°C-compatible fair-share carbon budget
+P904.9	T2,NDC	E	2°C-compatible fair-share carbon budget
+P904.10	T2,NDC	E	2°C-compatible fair-share carbon budget
+P904.11	T2	O	67% probability of restricting warming below 2°C
+P905.0	OTHER	E	-
+P906.0	T15	T	towards the Paris Agreement 1.5 °C target
+P906.1	NDC	-	current climate commitments
+P906.2	BASE	-	-
+P907.0	OTHER	-	-
+P908.0	OTHER	N	-
+P908.1	OTHER	N	-
+P909.0	LOWF	T	-
+P909.1	OTHER	T	-
+P909.2	OTHER	T	-
+P909.3	OTHER	T	-
+P910.0	OTHER	L,R	-
+P910.1	OTHER	-	-
+P910.2	OTHER	-	-
+P911.0	BASE	E,O	-
+P911.1	OTHER	-	-
+P911.2	OTHER	-	-
+P911.3	OTHER	-	-
+P911.4	OTHER	-	-
+P911.5	OTHER	-	-
+P911.6	OTHER	-	-
+P911.7	OTHER	-	-
+P911.8	OTHER	-	-
+P912.0	OTHER	T	-
+P912.1	OTHER	-	-
+P912.2	OTHER	T	-
+P912.3	OTHER	T	-
+P912.4	OTHER	-	-
+P912.5	OTHER	-	-
+P913.0	OTHER	L	-
+P913.1	T2	O	meeting a 2°C target
+P913.2	T2,NDC	E	50% chance of staying below 2°C
+P914.0	OTHER	E,T	-
+P914.1	OTHER	E,T	-
+P914.2	OTHER	E,T	-
+P914.3	OTHER	E	-
+P914.4	BASE	J	-
+P914.5	OTHER	E	-
+P914.6	OTHER	O	-
+P914.7	OTHER	T	-
+P914.8	OTHER	T	-
+P914.9	OTHER	T	-
+P914.10	NZ	O	Carbon neutrality and effective geoengineering technologies are implemented before 2060
+P914.11	NZ	O	carbon neutrality has to be reached by 2050
+P915.0	T2	-	limiting global warming to below 2 C
+P915.1	T15,NZ	-	limiting global warming to 1.5 C
+P915.2	NZ	-	reach net-zero CO2 emissions around 2050
+P915.3	T2	-	limit warming below 2 C
+P915.4	BASE	-	-
+P915.5	NDC	-	Nationally Determined Contributions (NDCs)
+P916.0	T2	E	compatible with 2 °C warming
+P917.0	OTHER	T	-
+P917.1	OTHER	T	-
+P917.2	OTHER	T	-
+P917.3	OTHER	T	-
+P918.0	OTHER	L	-
+P918.1	POL	R	per the territorial spatial master plan
+P918.2	OTHER	R	-
+P919.0	BASE	-	-
+P919.1	OTHER	-	-
+P919.2	OTHER	-	-
+P919.3	OTHER	-	-
+P919.4	OTHER	L	-
+P919.5	OTHER	-	-
+P919.6	OTHER	L	-
+P919.7	OTHER	-	-
+P919.8	OTHER	-	-
+P919.9	OTHER	R,L	-
+P919.10	OTHER	R,L	-
+P920.0	OTHER	L,E	-
+P921.0	LOWF	T,N	-
+P921.1	OTHER	T,N	-
+P921.2	OTHER	T,N	-
+P921.3	OTHER	T,N	-
+P921.4	OTHER	-	-
+P921.5	OTHER	-	-
+P921.6	NDC	-	based on Colombia's COP21 pledge
+P922.0	LOWF	R,J	-
+P922.1	OTHER	R	-
+P922.2	OTHER	J	-
+P923.0	OTHER	T	-
+P923.1	OTHER	T	-
+P923.2	OTHER	T	-
+P923.3	OTHER	T	-
+P923.4	OTHER	T	-
+P924.0	LOWF	T	-
+P924.1	LOWF	T	-
+P924.2	OTHER	-	-
+P924.3	OTHER	-	-
+P924.4	OTHER	T	-
+P924.5	OTHER	T	-
+P924.6	OTHER	T	-
+P924.7	OTHER	E	-
+P924.8	OTHER	-	-
+P924.9	OTHER	-	-
+P924.10	T2	E	Paris-compatible) with bacilliculture
+P925.0	OTHER	E	-
+P925.1	OTHER	E	-
+P925.2	OTHER	E	-
+P926.0	OTHER	R	-
+P926.1	BASE	R	-
+P926.2	OTHER	R	-
+P926.3	OTHER	R	-
+P926.4	OTHER	R	-
+P927.0	NZ	T	net-zero carbon emissions for the remaining time until 2400
+P927.1	OTHER	T	-
+P928.0	BASE	-	-
+P928.1	OTHER	-	-
+P928.2	OTHER	-	-
+P928.3	OTHER	C	-
+P929.0	BASE	N,E	-
+P929.1	OTHER	E,N,J	-
+P929.2	OTHER	E	-
+P929.3	OTHER	-	-
+P929.4	OTHER	-	-
+P930.0	OTHER	L	-
+P930.1	BASE	L	-
+P930.2	LOWF	L	-
+P930.3	OTHER	L	-
+P931.0	LOWF	N	-
+P931.1	OTHER	-	-
+P931.2	OTHER	-	-
+P931.3	OTHER	N	-
+P931.4	BASE	N	-
+P931.5	OTHER	N	-
+P931.6	OTHER	-	-
+P931.7	OTHER	N	-
+P932.0	BASE	E	-
+P932.1	OTHER	E	-
+P932.2	OTHER	E	-
+P932.3	OTHER	E	-
+P932.4	POL	E	needed to achieve the EU objectives on renewable energy production
+P933.0	BASE	N	-
+P933.1	BASE	N	-
+P933.2	OTHER	N	-
+P933.3	OTHER	N	-
+P933.4	OTHER	N	-
+P933.5	OTHER	N	-
+P933.6	OTHER	N	-
+P933.7	OTHER	N	-
+P934.0	BASE	-	-
+P934.1	OTHER	-	-
+P934.2	OTHER	-	-
+P934.3	OTHER	-	-
+P934.4	OTHER	-	-
+P934.5	OTHER	O	-
+P935.0	BASE	H	-
+P935.1	BASE	H	-
+P936.0	OTHER	-	-
+P936.1	OTHER	-	-
+P936.2	OTHER	-	-
+P936.3	OTHER	-	-
+P936.4	OTHER	-	-
+P936.5	OTHER	-	-
+P936.6	OTHER	-	-
+P936.7	OTHER	-	-
+P937.0	BASE	E	-
+P937.1	OTHER	-	-
+P937.2	OTHER	-	-
+P937.3	OTHER	-	-
+P937.4	OTHER	-	-
+P937.5	OTHER	-	-
+P937.6	OTHER	-	-
+P938.0	OTHER	O,E,L	-
+P938.1	OTHER	-	-
+P938.2	OTHER	E	-
+P938.3	OTHER	-	-
+P938.4	OTHER	-	-
+P938.5	OTHER	-	-
+P938.6	OTHER	-	-
+P938.7	OTHER	-	-
+P939.0	OTHER	R	-
+P939.1	OTHER	-	-
+P939.2	OTHER	-	-
+P939.3	BASE	-	-
+P939.4	OTHER	-	-
+P940.0	T15	-	ratcheting ambition to reach 1.5 °C in 2100
+P941.0	POL	E	Total EU-27 reduction 42% vs. 1990
+P941.1	POL	E	Total EU-27 reduction 42% vs. 1990
+P941.2	POL	E	Total EU-27 reduction 42% vs. 1990
+P941.3	POL	E	Total EU-27 reduction 42% vs. 1990
+P941.4	POL	E	Total EU-27 reduction 42% vs. 1990
+P941.5	POL	E	Total EU-27 reduction 42% vs. 1990
+P941.6	NZ	L	then 90% (net-zero)
+P941.7	NZ	L	then 90% (net-zero)
+P941.8	NZ	L	then 90% (net-zero)
+P942.0	OTHER	C	-
+P942.1	OTHER	-	-
+P942.2	OTHER	-	-
+P942.3	OTHER	-	-
+P942.4	OTHER	-	-
+P942.5	OTHER	-	-
+P942.6	OTHER	-	-
+P942.7	OTHER	-	-
+P942.8	BASE	-	-
+P942.9	OTHER	J	-
+P942.10	T2	E	warming: 2-degree Celsius
+P942.11	BASE	E	-
+P943.0	BASE	-	-
+P943.1	OTHER	-	-
+P943.2	OTHER	-	-
+P943.3	OTHER	-	-
+P943.4	OTHER	L	-
+P943.5	OTHER	L	-
+P943.6	BASE	-	-
+P943.7	BASE	-	-
+P943.8	OTHER	-	-
+P943.9	OTHER	-	-
+P943.10	OTHER	-	-
+P943.11	OTHER	-	-
+P943.12	OTHER	-	-
+P944.0	BASE	-	-
+P944.1	OTHER	-	-
+P944.2	OTHER	-	-
+P944.3	OTHER	T	-
+P944.4	LOWF	-	-
+P944.5	OTHER	-	-
+P944.6	OTHER	-	-
+P944.7	OTHER	T	-
+P945.0	BASE	-	-
+P945.1	POL	E	mitigation measures outlined in the SEACAP are in place
+P946.0	LOWF	R	-
+P946.1	OTHER	R	-
+P946.2	OTHER	-	-
+P946.3	OTHER	R	-
+P946.4	OTHER	-	-
+P946.5	OTHER	-	-
+P946.6	OTHER	-	-
+P946.7	OTHER	-	-
+P946.8	OTHER	R	-
+P946.9	OTHER	R	-
+P946.10	OTHER	R	-
+P946.11	OTHER	-	-
+P946.12	OTHER	-	-
+P946.13	OTHER	-	-
+P947.0	BASE	L	-
+P947.1	T15	-	climate mitigation policy to achieve 1.5 °C by 2100
+P947.2	OTHER	-	-
+P947.3	T15	L	climate policy for 1.5 °C by 2100
+P948.0	BASE	T	-
+P948.1	OTHER	-	-
+P948.2	OTHER	T	-
+P948.3	OTHER	T	-
+P948.4	OTHER	O	-
+P948.5	OTHER	O	-
+P948.6	OTHER	-	-
+P948.7	OTHER	-	-
+P948.8	OTHER	T	-
+P948.9	T15	-	keep warming below 1.5 °C
+P949.0	OTHER	E	-
+P949.1	OTHER	E	-
+P950.0	BASE	L	-
+P950.1	OTHER	L	-
+P950.2	OTHER	L	-
+P950.3	OTHER	L	-
+P950.4	OTHER	L	-
+P950.5	OTHER	N	-
+P950.6	OTHER	N	-
+P950.7	OTHER	N	-
+P950.8	OTHER	N	-
+P950.9	OTHER	N	-
+P950.10	BASE	L	-
+P950.11	OTHER	N,E,L	-
+P950.12	OTHER	L,N	-
+P951.0	OTHER	-	-
+P951.1	BASE	R	-
+P951.2	OTHER	R,C	-
+P951.3	OTHER	-	-
+P951.4	OTHER	-	-
+P951.5	OTHER	R	-
+P951.6	OTHER	-	-
+P951.7	OTHER	-	-
+P951.8	OTHER	-	-
+P951.9	OTHER	-	-
+P951.10	OTHER	-	-
+P952.0	OTHER	J	-
+P952.1	OTHER	J	-
+P952.2	OTHER	-	-
+P952.3	OTHER	J	-
+P953.0	BASE	E	-
+P953.1	NDC	E	The NDC target range brings this back
+P953.2	BASE	-	-
+P953.3	NDC	-	Malaysia's NDC target is compared with its projected
+P953.4	BASE	E	-
+P953.5	NDC	E	Philippines: 2030 NDC target range
+P953.6	BASE	E	-
+P953.7	NDC	-	Singapore's NDC target is compared with its projected
+P953.8	BASE	E	-
+P953.9	NDC	E	Thailand: 2030 NDC target range
+P953.10	BASE	E	-
+P953.11	NDC	E	Vietnam's NDC specifies an unconditional 8% GHG reduction below BAU
+P954.0	BASE	-	-
+P954.1	OTHER	-	-
+P955.0	LOWF	N	-
+P955.1	OTHER	N	-
+P955.2	OTHER	N	-
+P955.3	OTHER	N	-
+P955.4	OTHER	N	-
+P956.0	T2	-	consistent with the 2 °C goal
+P956.1	T2	-	consistent with the 2 °C goal
+P956.2	T15	-	consistent with the 1.5 °C goal
+P956.3	T15	-	consistent with the 1.5 °C goal
+P957.0	LOWF	-	-
+P957.1	LOWF	-	-
+P957.2	OTHER	-	-
+P957.3	OTHER	R	-
+P958.0	BASE	T	-
+P958.1	T2	C,T,J	temperature increase kept below 2 °C by 2100
+P958.2	T15	C,T,J	temperature increase kept below 1.5 °C by 2100
+P959.0	BASE	E	-
+P959.1	OTHER	E	-
+P959.2	OTHER	E	-
+P959.3	OTHER	E	-
+P960.0	OTHER	E	-
+P960.1	OTHER	E	-
+P961.0	BASE	-	-
+P961.1	NDC	O	Unconditional national mitigation pledges
+P962.0	OTHER	E	-
+P962.1	OTHER	-	-
+P962.2	OTHER	-	-
+P962.3	OTHER	-	-
+P962.4	OTHER	-	-
+P962.5	OTHER	-	-
+P962.6	OTHER	-	-
+P962.7	OTHER	-	-
+P962.8	OTHER	-	-
+P963.0	OTHER	-	-
+P963.1	OTHER	-	-
+P963.2	OTHER	C	-
+P963.3	BASE	-	-
+P964.0	BASE	E	-
+P964.1	OTHER	E	-
+P964.2	OTHER	E	-
+P965.0	OTHER	-	-
+P965.1	OTHER	-	-
+P965.2	OTHER	-	-
+P965.3	OTHER	-	-
+P965.4	OTHER	-	-
+P965.5	OTHER	-	-
+P965.6	OTHER	-	-
+P965.7	OTHER	-	-
+P965.8	OTHER	-	-
+P965.9	OTHER	-	-
+P965.10	OTHER	-	-
+P965.11	OTHER	-	-
+P966.0	T15	E	limiting warming below 1.5 °C
+P966.1	T15	E	returning below 1.5 °C after overshoot
+P966.2	T2	E	limiting warming below 2 °C
+P967.0	BASE	-	-
+P967.1	BASE	-	-
+P967.2	BASE	-	-
+P967.3	NDC	T	global and regional INDC emission targets as policy scenario
+P967.4	NDC	T	global and regional INDC emission targets as policy scenario
+P967.5	NDC	T	global and regional INDC emission targets as policy scenario
+P968.0	BASE	E	-
+P968.1	POL	E,C	existing CO2 intensity reduction targets
+P968.2	NDC	E,N	reflecting newly announced policies
+P969.0	BASE	E	-
+P969.1	NDC	L,E	Full global implementation of the COP26 declaration to end deforestation by 2030
+P970.0	OTHER	O	-
+P971.0	OTHER	N	-
+P971.1	OTHER	N	-
+P972.0	OTHER	-	-
+P972.1	OTHER	R	-
+P972.2	OTHER	R	-
+P972.3	OTHER	R	-
+P972.4	OTHER	R	-
+P972.5	OTHER	R	-
+P972.6	OTHER	R	-
+P972.7	OTHER	R	-
+P972.8	OTHER	R	-
+P972.9	OTHER	R	-
+P972.10	OTHER	R	-
+P973.0	OTHER	E	-
+P973.1	OTHER	-	-
+P973.2	OTHER	-	-
+P973.3	OTHER	-	-
+P973.4	OTHER	E	-
+P974.0	BASE	R	-
+P974.1	OTHER	R	-
+P974.2	OTHER	-	-
+P974.3	OTHER	-	-
+P974.4	OTHER	-	-
+P974.5	OTHER	-	-
+P974.6	OTHER	-	-
+P974.7	OTHER	-	-
+P974.8	OTHER	-	-
+P974.9	OTHER	-	-
+P974.10	OTHER	-	-
+P974.11	OTHER	-	-
+P974.12	OTHER	O	-
+P974.13	OTHER	-	-
+P974.14	OTHER	R	-
+P974.15	OTHER	R	-
+P974.16	OTHER	R	-
+P974.17	OTHER	R	-
+P975.0	OTHER	N	-
+P975.1	OTHER	-	-
+P975.2	OTHER	N	-
+P976.0	BASE	E	-
+P976.1	T2	E	SSP2 with RCP2.6, 2 °C-compliant
+P976.2	T15	E	SSP2 with RCP1.9, 1.5 °C-compliant
+P977.0	BASE	E	-
+P977.1	OTHER	E	-
+P977.2	OTHER	E	-
+P977.3	OTHER	E	-
+P978.0	OTHER	-	-
+P978.1	OTHER	J	-
+P978.2	OTHER	C	-
+P978.3	OTHER	C	-
+P979.0	OTHER	R	-
+P979.1	OTHER	R	-
+P980.0	BASE	-	-
+P980.1	OTHER	E	-
+P980.2	OTHER	E	-
+P980.3	OTHER	E	-
+P981.0	LOWF	-	-
+P981.1	LOWF	-	-
+P981.2	OTHER	-	-
+P981.3	OTHER	-	-
+P981.4	OTHER	-	-
+P981.5	OTHER	-	-
+P981.6	OTHER	-	-
+P981.7	OTHER	-	-
+P981.8	OTHER	-	-
+P982.0	OTHER	-	-
+P982.1	OTHER	-	-
+P983.0	BASE	E	-
+P983.1	OTHER	-	-
+P983.2	OTHER	E	-
+P983.3	OTHER	-	-
+P983.4	OTHER	E	-
+P983.5	BASE	E	-
+P983.6	OTHER	-	-
+P983.7	OTHER	E	-
+P983.8	OTHER	-	-
+P983.9	OTHER	E	-
+P984.0	T15	T	consistent with keeping warming below 1.5 °C
+P984.1	T2	T	Strong mitigation consistent with below 2 °C
+P984.2	OTHER	T	-
+P984.3	OTHER	T	-
+P984.4	NDC	-	Pathway representing current NDC pledges
+P985.0	BASE	N	-
+P985.1	OTHER	J	-
+P985.2	OTHER	E,N	-
+P985.3	OTHER	N	-
+P985.4	OTHER	N	-
+P985.5	OTHER	J,N	-
+P986.0	BASE	E	-
+P986.1	OTHER	O	-
+P986.2	OTHER	O	-
+P986.3	OTHER	O	-
+P986.4	OTHER	O	-
+P986.5	OTHER	J	-
+P987.0	LOWF	L	-
+P987.1	LOWF	L	-
+P987.2	OTHER	L	-
+P987.3	OTHER	L	-
+P987.4	OTHER	L	-
+P987.5	OTHER	L	-
+P988.0	BASE	-	-
+P988.1	T2	R	name: 2.0 °C–50% | desc: SSP2-based mitigation
+P988.2	T2	R	name: 2.0 °C–66% | desc: SSP2-based mitigation
+P988.3	T15	N,R	name: 1.5 °C–66% | desc: SSP2-based mitigation
+P989.0	OTHER	-	-
+P989.1	OTHER	-	-
+P989.2	OTHER	-	-
+P989.3	OTHER	-	-
+P990.0	BASE	E	-
+P990.1	OTHER	E	-
+P990.2	OTHER	E	-
+P990.3	OTHER	E	-
+P990.4	OTHER	-	-
+P990.5	OTHER	-	-
+P991.0	OTHER	O	-
+P991.1	OTHER	-	-
+P991.2	OTHER	-	-
+P991.3	OTHER	-	-
+P991.4	OTHER	-	-
+P991.5	OTHER	O	-
+P991.6	OTHER	O	-
+P991.7	OTHER	O	-
+P991.8	OTHER	-	-
+P991.9	OTHER	O	-
+P991.10	OTHER	O	-
+P991.11	OTHER	-	-
+P991.12	OTHER	-	-
+P991.13	OTHER	-	-
+P991.14	OTHER	-	-
+P991.15	OTHER	O	-
+P991.16	OTHER	-	-
+P991.17	OTHER	-	-
+P991.18	OTHER	O	-
+P991.19	OTHER	O	-
+P991.20	OTHER	T	-
+P991.21	OTHER	T	-
+P991.22	OTHER	O	-
+P991.23	OTHER	-	-
+P991.24	OTHER	O	-
+P991.25	OTHER	O	-
+P991.26	BASE	T	-
+P991.27	OTHER	T	-
+P991.28	OTHER	T	-
+P991.29	OTHER	O	-
+P992.0	POL	L	Forest land area follows the National Forest Management Plan
+P992.1	BASE	-	-
+P992.2	OTHER	L	-
+P993.0	BASE	-	-
+P993.1	OTHER	E	-
+P993.2	OTHER	O	-
+P993.3	OTHER	-	-
+P994.0	BASE	-	-
+P994.1	T2	C	carbon pricing for the 2 °C target
+P994.2	OTHER	-	-
+P994.3	OTHER	E	-
+P994.4	T2	C	carbon pricing for the 2 °C target
+P994.5	OTHER	-	-
+P994.6	OTHER	-	-
+P994.7	OTHER	-	-
+P994.8	OTHER	-	-
+P994.9	OTHER	E	-
+P994.10	OTHER	-	-
+P994.11	POL	-	100% EV shares by 2030 (EU, India), 2040 (Canada) and 2050 elsewhere
+P995.0	OTHER	L,R	-
+P995.1	OTHER	R	-
+P995.2	OTHER	L,R	-
+P995.3	OTHER	R	-
+P995.4	OTHER	-	-
+P995.5	OTHER	-	-
+P996.0	OTHER	C	-
+P996.1	OTHER	C	-
+P996.2	OTHER	C	-
+P996.3	OTHER	C	-
+P996.4	OTHER	-	-
+P996.5	OTHER	-	-
+P996.6	OTHER	-	-
+P996.7	OTHER	-	-
+P996.8	OTHER	-	-
+P996.9	OTHER	-	-
+P996.10	OTHER	-	-
+P996.11	OTHER	-	-
+P997.0	OTHER	R	-
+P997.1	OTHER	R	-
+P997.2	OTHER	R	-
+P998.0	BASE	T	-
+P998.1	OTHER	-	-
+P998.2	OTHER	C,J	-
+P999.0	OTHER	E	-
+P999.1	OTHER	E	-
+P999.2	OTHER	E	-
+P1000.0	OTHER	-	-
+P1000.1	OTHER	-	-
+P1000.2	OTHER	-	-
+P1000.3	OTHER	-	-
+P1001.0	OTHER	E,C	-
+P1001.1	OTHER	C	-
+P1001.2	OTHER	C	-
+P1001.3	OTHER	C	-
+P1001.4	OTHER	E	-
+P1001.5	OTHER	O	-
+P1001.6	OTHER	C	-
+P1001.7	OTHER	C	-
+P1001.8	OTHER	C	-
+P1001.9	OTHER	-	-
+P1002.0	T15	C	warming: 1.5 °C
+P1002.1	T15,NZ	C	netzero: 2050 GHG European Union
+P1002.2	T15,NZ	C	netzero: 2050 GHG European Union
+P1002.3	T15	C	warming: 1.5 °C
+P1002.4	T15,NZ	C	netzero: 2050 GHG European Union
+P1003.0	LOWF	T	-
+P1003.1	OTHER	-	-
+P1003.2	OTHER	-	-
+P1003.3	OTHER	T	-
+P1004.0	BASE	R	-
+P1004.1	OTHER	-	-
+P1004.2	OTHER	-	-
+P1004.3	OTHER	J	-
+P1005.0	BASE	-	-
+P1005.1	OTHER	-	-
+P1005.2	OTHER	-	-
+P1005.3	OTHER	-	-
+P1005.4	OTHER	-	-
+P1006.0	BASE	E	-
+P1006.1	OTHER	E	-
+P1006.2	OTHER	E	-
+P1006.3	OTHER	E	-
+P1006.4	OTHER	E	-
+P1006.5	OTHER	E	-
+P1006.6	OTHER	E	-
+P1007.0	BASE	N,E	-
+P1007.1	OTHER	-	-
+P1007.2	OTHER	-	-
+P1007.3	OTHER	-	-
+P1007.4	OTHER	-	-
+P1007.5	OTHER	-	-
+P1007.6	OTHER	-	-
+P1007.7	OTHER	-	-
+P1007.8	OTHER	-	-
+P1007.9	OTHER	-	-
+P1008.0	T2	L,E	well below 2 ◦C mitigation tar
+P1008.1	T2	L,J	well below 2 ◦C mitigation tar
+P1008.2	T2	N,E,L	well below 2 ◦C mitigation tar
+P1008.3	T2	-	well below 2 ◦C mitigation tar
+P1008.4	T2	J,N	well below 2 ◦C mitigation tar
+P1008.5	T2	L	well below 2 ◦C mitigation tar
+P1008.6	T2	E	well below 2 ◦C mitigation tar
+P1008.7	T2	L,J	well below 2 ◦C mitigation tar
+P1008.8	T2	N,E	well below 2 ◦C mitigation tar
+P1008.9	T2	T	well below 2 ◦C mitigation tar
+P1008.10	T2	J,N	well below 2 ◦C mitigation tar
+P1008.11	T2	L,E	well below 2 ◦C mitigation tar
+P1008.12	BASE	L,E	-
+P1009.0	BASE	-	-
+P1009.1	POL	-	40% GHG reduction mainly via limited, specific GHG actions
+P1009.2	POL	-	40% GHG reduction with energy efficiency policies
+P1009.3	POL	-	ambitious energy efficiency policies and a 30% RES target
+P1009.4	POL	-	45% GHG reduction with energy efficiency and 35% RES target
+P1010.0	OTHER	E	-
+P1010.1	OTHER	-	-
+P1011.0	T15	J	meets the 1.5 °C target
+P1011.1	T2	J	meets the 2 °C target
+P1011.2	OTHER	J	-
+P1011.3	OTHER	J	-
+P1011.4	OTHER	J	-
+P1011.5	OTHER	J	-
+P1011.6	OTHER	J	-
+P1011.7	OTHER	J	-
+P1011.8	OTHER	J	-
+P1012.0	BASE	-	-
+P1012.1	OTHER	T	-
+P1012.2	OTHER	T	-
+P1013.0	OTHER	R	-
+P1013.1	OTHER	R	-
+P1013.2	OTHER	R	-
+P1013.3	OTHER	R	-
+P1013.4	OTHER	R	-
+P1013.5	OTHER	R	-
+P1013.6	OTHER	R	-
+P1013.7	OTHER	R	-
+P1014.0	NZ	-	USA og Kina slår seg sammen i et klimanøytralt energikartell
+P1014.1	BASE	-	-
+P1014.2	OTHER	-	-
+P1015.0	T2,NZ	T	warming: well below 2 °C
+P1015.1	T2,NZ	R,T	warming: well below 2 °C
+P1015.2	NZ	T	Switchgrass is cultivated only in CN countries under SSP5
+P1015.3	NZ	R,T	cultivated in both CN and non-CN countries under SSP5
+P1015.4	T2,NZ	T	warming: well below 2 °C
+P1015.5	T2,NZ	R,T	warming: well below 2 °C
+P1015.6	NZ	T	restricted to CN countries
+P1015.7	NZ	R,T	covering both CN and non-CN countries
+P1016.0	OTHER	L	-
+P1016.1	OTHER	L	-
+P1017.0	T15	J	keeping transient temperatures below 1.5 °C relative to preindustrial
+P1017.1	T2	J	keeping transient temperatures below 2 °C relative to preindustrial
+P1017.2	OTHER	J	-
+P1017.3	BASE	J,H	-
+P1018.0	BASE	J	-
+P1018.1	OTHER	J	-
+P1018.2	OTHER	J	-
+P1018.3	OTHER	J	-
+P1018.4	OTHER	J	-
+P1018.5	OTHER	J	-
+P1019.0	T2	T	prevent global mean temperatures from exceeding 2°C of total warming
+P1019.1	OTHER	T	-
+P1019.2	OTHER	T	-
+P1019.3	OTHER	T	-
+P1019.4	OTHER	T	-
+P1020.0	OTHER	N	-
+P1020.1	OTHER	N	-
+P1021.0	OTHER	T	-
+P1021.1	OTHER	T	-
+P1022.0	BASE	-	-
+P1022.1	OTHER	-	-
+P1022.2	OTHER	-	-
+P1022.3	OTHER	-	-
+P1022.4	OTHER	-	-
+P1023.0	OTHER	O	-
+P1024.0	OTHER	O,C	-
+P1025.0	BASE	N	-
+P1025.1	BASE	-	-
+P1025.2	BASE	N	-
+P1025.3	T2	N	limiting warming to below 2 °C
+P1025.4	T2	-	limiting warming to below 2 °C
+P1025.5	T2	-	limiting warming to below 2 °C
+P1025.6	T15	N	limiting warming to below 1.5 °C
+P1025.7	T15	-	limiting warming to below 1.5 °C
+P1026.0	OTHER	E	-
+P1027.0	BASE	E,N	-
+P1027.1	POL	N	Prioritized renewables, hydropower, efficiency, electrified cooking and transport
+P1027.2	NDC	N	Multilateral agreements and IPCC/IEA/BP trends
+P1028.0	OTHER	H	-
+P1028.1	OTHER	-	-
+P1028.2	OTHER	-	-
+P1028.3	POL	O	accounting for IRA tax credits
+P1029.0	BASE	T	-
+P1029.1	OTHER	-	-
+P1029.2	OTHER	-	-
+P1029.3	OTHER	-	-
+P1029.4	OTHER	T	-
+P1029.5	OTHER	T	-
+P1029.6	OTHER	-	-
+P1030.0	T15	-	below 1.5 °C temperature change in 2100 with limited or no temperature overshoot
+P1030.1	OTHER	-	-
+P1030.2	T2	-	less than 2 °C temperature increase in 2100 with at least 67% probability
+P1030.3	OTHER	-	-
+P1030.4	OTHER	-	-
+P1030.5	OTHER	-	-
+P1030.6	OTHER	-	-
+P1031.0	BASE	-	-
+P1031.1	T2	-	carbon tax consistent with well below 2 °C
+P1031.2	BASE	-	-
+P1031.3	OTHER	-	-
+P1031.4	OTHER	-	-
+P1031.5	OTHER	-	-
+P1031.6	BASE	-	-
+P1032.0	OTHER	E	-
+P1032.1	OTHER	E	-
+P1033.0	BASE	-	-
+P1033.1	OTHER	T	-
+P1033.2	OTHER	-	-
+P1033.3	OTHER	T	-
+P1033.4	T2	-	warming: below 2 °C with > 67% probabil
+P1033.5	OTHER	T	-
+P1034.0	LOWF	T	-
+P1034.1	OTHER	T	-
+P1034.2	OTHER	T	-
+P1035.0	BASE	E	-
+P1035.1	OTHER	E	-
+P1035.2	NDC	E	Changning could achieve its carbon peak target before 2030
+P1035.3	OTHER	E	-
+P1036.0	OTHER	T	-
+P1036.1	OTHER	-	-
+P1036.2	OTHER	-	-
+P1037.0	OTHER	O	-
+P1038.0	T2	J	represents the 2 °C target
+P1038.1	OTHER	-	-
+P1038.2	OTHER	-	-
+P1038.3	OTHER	-	-
+P1038.4	OTHER	-	-
+P1039.0	LOWF	-	-
+P1039.1	OTHER	-	-
+P1039.2	OTHER	-	-
+P1039.3	OTHER	T	-
+P1040.0	T2	-	consistent with limiting temperature changes to below 2 °C
+P1040.1	OTHER	T,E	-
+P1040.2	OTHER	T,E	-
+P1041.0	OTHER	R	-
+P1042.0	OTHER	-	-
+P1042.1	NDC	J	Both US and other countries meet COP21 targets
+P1042.2	OTHER	-	-
+P1043.0	BASE	-	-
+P1043.1	OTHER	-	-
+P1043.2	OTHER	E	-
+P1043.3	OTHER	-	-
+P1044.0	BASE	-	-
+P1044.1	BASE	-	-
+P1044.2	BASE	-	-
+P1044.3	T2	-	warming: two-degree target (2.6 W/m2)
+P1044.4	T2	H	warming: two-degree target (2.6 W/m2)
+P1044.5	OTHER	-	-
+P1045.0	OTHER	R	-
+P1045.1	OTHER	R	-
+P1045.2	OTHER	R	-
+P1045.3	OTHER	R	-
+P1045.4	OTHER	R	-
+P1045.5	OTHER	R	-
+P1046.0	BASE	N	-
+P1046.1	OTHER	N	-
+P1046.2	POL	N	State-level emission reduction targets
+P1046.3	OTHER	C	-
+P1046.4	POL	N	State-wide renewable energy targets produce a 100% renewable electricity pathway
+P1046.5	POL	N	The National Energy Productivity Plan adds energy efficiency
+P1046.6	OTHER	N	-
+P1046.7	OTHER	N	-
+P1047.0	LOWF	T	-
+P1047.1	OTHER	T	-
+P1047.2	OTHER	T	-
+P1047.3	OTHER	T	-
+P1047.4	OTHER	T	-
+P1047.5	NZ	T	Emissions reach zero in the optimization year and remain zero afterwards
+P1048.0	OTHER	-	-
+P1049.0	OTHER	-	-
+P1049.1	OTHER	-	-
+P1049.2	OTHER	-	-
+P1049.3	OTHER	-	-
+P1049.4	OTHER	-	-

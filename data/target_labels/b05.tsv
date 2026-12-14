@@ -1,0 +1,684 @@
+P750.0	BASE	E	-
+P750.1	BASE	-	-
+P750.2	BASE	E	-
+P750.3	OTHER	E	-
+P750.4	OTHER	E,N	-
+P750.5	OTHER	E,N	-
+P751.0	BASE	E	-
+P751.1	OTHER	E	-
+P752.0	NZ	-	2050 CO2 Sweden
+P752.1	NZ	-	2050 CO2 Sweden
+P752.2	NZ	-	2050 CO2 Sweden
+P752.3	NZ	-	2050 CO2 Sweden
+P753.0	BASE	E	-
+P753.1	OTHER	E	-
+P753.2	OTHER	E	-
+P754.0	LOWF	H	-
+P754.1	OTHER	H	-
+P754.2	OTHER	H	-
+P754.3	OTHER	H	-
+P755.0	BASE	E	-
+P755.1	NDC	-	NDCs only for China, Europe, USA and India
+P755.2	NDC	-	Same NDC for all six regions
+P755.3	T2	C	2.0oC scenario Increased NDC but equal shares
+P755.4	T15	-	1.5oC scenario Increased NDC but equal shares
+P755.5	OTHER	-	-
+P756.0	LOWF	-	-
+P756.1	LOWF	-	-
+P756.2	OTHER	-	-
+P756.3	LOWF	-	-
+P756.4	LOWF	-	-
+P756.5	NZ	-	carbon neutrality by 2035
+P756.6	OTHER	-	-
+P757.0	LOWF	-	-
+P757.1	OTHER	-	-
+P757.2	OTHER	L	-
+P757.3	OTHER	-	-
+P758.0	OTHER	-	-
+P758.1	OTHER	-	-
+P758.2	OTHER	-	-
+P758.3	OTHER	-	-
+P759.0	OTHER	-	-
+P759.1	OTHER	-	-
+P759.2	OTHER	L	-
+P759.3	OTHER	-	-
+P759.4	OTHER	-	-
+P760.0	BASE	E	-
+P760.1	OTHER	E	-
+P760.2	OTHER	E	-
+P760.3	OTHER	E	-
+P760.4	OTHER	E	-
+P760.5	OTHER	E	-
+P761.0	BASE	E,H	-
+P761.1	POL	E,H	Existing Irish EV policy: 50,000 EVs and PHEVs by 2020
+P761.2	OTHER	E,H	-
+P762.0	OTHER	O	-
+P762.1	LOWF	-	-
+P762.2	OTHER	-	-
+P762.3	NZ	-	net-zero emission type pathways
+P763.0	LOWF	O	-
+P763.1	OTHER	O	-
+P763.2	OTHER	O	-
+P763.3	OTHER	O	-
+P763.4	OTHER	O	-
+P763.5	OTHER	-	-
+P763.6	OTHER	-	-
+P763.7	OTHER	O	-
+P763.8	OTHER	O	-
+P763.9	OTHER	-	-
+P763.10	OTHER	-	-
+P764.0	OTHER	-	-
+P764.1	OTHER	-	-
+P765.0	OTHER	R	-
+P765.1	OTHER	R,N	-
+P766.0	NDC	T	implied by current NDCs as assessed by the Climate Action Tracker
+P766.1	NDC	T	all countries at their lowest NDC or policy level
+P766.2	OTHER	T	-
+P766.3	OTHER	T	-
+P766.4	OTHER	T	-
+P766.5	OTHER	T	-
+P766.6	OTHER	T	-
+P766.7	OTHER	T	-
+P766.8	OTHER	T	-
+P766.9	OTHER	T	-
+P766.10	T15	T	1.5 °C consistent pathway based on SSP1-RCP1.9 emissions
+P767.0	BASE	L	-
+P767.1	OTHER	L	-
+P767.2	OTHER	L	-
+P767.3	OTHER	-	-
+P767.4	OTHER	L	-
+P767.5	OTHER	-	-
+P767.6	OTHER	L	-
+P767.7	OTHER	-	-
+P767.8	OTHER	-	-
+P767.9	OTHER	-	-
+P768.0	OTHER	-	-
+P768.1	OTHER	-	-
+P768.2	OTHER	L	-
+P768.3	OTHER	T	-
+P768.4	OTHER	-	-
+P768.5	OTHER	-	-
+P769.0	BASE	C,H	-
+P769.1	NZ	C,H	full decarbonization by 2050
+P769.2	OTHER	T	-
+P770.0	BASE	E	-
+P770.1	OTHER	E	-
+P770.2	OTHER	E	-
+P771.0	OTHER	C	-
+P771.1	OTHER	-	-
+P771.2	OTHER	-	-
+P772.0	BASE	J	-
+P772.1	NDC	-	each country's NDC
+P772.2	T2	J	Well below 2 °C with globally uniform carbon price
+P772.3	T15	-	Well below 1.5 °C with globally uniform carbon price
+P773.0	OTHER	-	-
+P773.1	OTHER	-	-
+P773.2	BASE	-	-
+P773.3	OTHER	L	-
+P773.4	OTHER	N	-
+P774.0	BASE	E,O	-
+P774.1	OTHER	E,H	-
+P774.2	OTHER	E	-
+P774.3	OTHER	E	-
+P774.4	OTHER	H	-
+P774.5	OTHER	H	-
+P775.0	OTHER	C	-
+P775.1	OTHER	-	-
+P775.2	OTHER	-	-
+P776.0	OTHER	J	-
+P776.1	OTHER	J	-
+P776.2	BASE	J	-
+P776.3	LOWF	J	-
+P776.4	LOWF	J	-
+P777.0	BASE	-	-
+P777.1	T2	-	to stabilise warming at 2 °C
+P778.0	BASE	E	-
+P778.1	OTHER	E	-
+P778.2	T2	-	not exceed the 2 °C temperature increase
+P778.3	OTHER	E	-
+P778.4	OTHER	C	-
+P779.0	OTHER	T	-
+P779.1	OTHER	T	-
+P779.2	OTHER	T	-
+P779.3	OTHER	T	-
+P780.0	OTHER	T	-
+P780.1	OTHER	T	-
+P780.2	OTHER	T	-
+P780.3	OTHER	T	-
+P780.4	BASE	-	-
+P781.0	OTHER	T	-
+P781.1	OTHER	T	-
+P781.2	OTHER	T	-
+P781.3	OTHER	T	-
+P782.0	LOWF	R	-
+P782.1	OTHER	R	-
+P782.2	OTHER	R	-
+P783.0	OTHER	J	-
+P783.1	OTHER	J	-
+P783.2	OTHER	-	-
+P783.3	NZ	J	Korea 2050 carbon-neutral plan annual reductions
+P783.4	NZ	-	Korea 2050 carbon-neutral plan annual reductions
+P783.5	NZ	-	Korea 2050 carbon-neutral plan annual reductions
+P783.6	NZ	J	Korea 2050 carbon-neutral plan annual reductions
+P783.7	NZ	-	Korea 2050 carbon-neutral plan annual reductions
+P783.8	NZ	-	Korea 2050 carbon-neutral plan annual reductions
+P783.9	NZ	J	Korea 2050 carbon-neutral plan annual reductions
+P783.10	NZ	-	Korea 2050 carbon-neutral plan annual reductions
+P783.11	NZ	-	Korea 2050 carbon-neutral plan annual reductions
+P784.0	OTHER	L	-
+P784.1	OTHER	L	-
+P784.2	OTHER	L	-
+P784.3	OTHER	L	-
+P785.0	OTHER	-	-
+P785.1	OTHER	-	-
+P785.2	OTHER	-	-
+P785.3	OTHER	-	-
+P785.4	OTHER	-	-
+P786.0	OTHER	E	-
+P787.0	BASE	-	-
+P787.1	OTHER	T	-
+P787.2	LOWF	T	-
+P787.3	OTHER	-	-
+P787.4	OTHER	-	-
+P787.5	OTHER	-	-
+P787.6	BASE	-	-
+P788.0	OTHER	C,T	-
+P788.1	OTHER	C	-
+P788.2	OTHER	C	-
+P788.3	OTHER	C,T	-
+P789.0	BASE	-	-
+P789.1	OTHER	-	-
+P789.2	OTHER	-	-
+P789.3	OTHER	-	-
+P789.4	OTHER	-	-
+P789.5	OTHER	-	-
+P789.6	OTHER	-	-
+P789.7	OTHER	-	-
+P790.0	BASE	E	-
+P790.1	OTHER	E,H	-
+P790.2	OTHER	E,H	-
+P791.0	BASE	O	-
+P791.1	OTHER	E	-
+P791.2	T2	E	climate policy measures that align to the Paris climate agreement
+P792.0	OTHER	L	-
+P792.1	OTHER	-	-
+P792.2	OTHER	-	-
+P792.3	OTHER	-	-
+P792.4	OTHER	-	-
+P792.5	OTHER	L	-
+P793.0	BASE	C	-
+P793.1	OTHER	C	-
+P793.2	OTHER	C	-
+P793.3	NDC	C	Malaysia's INDC to COP21
+P794.0	BASE	-	-
+P794.1	OTHER	-	-
+P794.2	OTHER	H	-
+P794.3	OTHER	-	-
+P794.4	OTHER	-	-
+P794.5	OTHER	-	-
+P794.6	OTHER	-	-
+P794.7	OTHER	H	-
+P794.8	OTHER	-	-
+P794.9	OTHER	-	-
+P795.0	OTHER	N	-
+P795.1	OTHER	-	-
+P795.2	OTHER	N	-
+P795.3	OTHER	N	-
+P795.4	OTHER	N	-
+P795.5	OTHER	-	-
+P795.6	OTHER	-	-
+P795.7	OTHER	-	-
+P795.8	OTHER	N	-
+P795.9	OTHER	-	-
+P795.10	OTHER	-	-
+P796.0	T2	R	2 °C scenarios
+P797.0	BASE	R	-
+P797.1	T2	R	limit cumulative CO2 emissions below a 2 °C temperature increase
+P797.2	OTHER	R	-
+P798.0	OTHER	R	-
+P799.0	BASE	-	-
+P799.1	NDC	C,H	Nationally determined contributions under SSP2
+P799.2	T2	-	2°C stabilisation target in 2100
+P799.3	T2	C,H	2°C stabilisation target in 2100
+P799.4	T2	-	2°C stabilisation target in 2100
+P799.5	T15	C,H	1·5°C stabilisation target in 2100
+P799.6	T15	-	1·5°C stabilisation target in 2100
+P799.7	T15	-	1·5°C stabilisation target in 2100
+P800.0	OTHER	E	-
+P801.0	BASE	E	-
+P802.0	OTHER	T	-
+P802.1	OTHER	-	-
+P802.2	OTHER	-	-
+P802.3	OTHER	-	-
+P803.0	BASE	-	-
+P803.1	OTHER	-	-
+P803.2	NZ	-	carbon neutrality decarbonization scenario
+P803.3	BASE	-	-
+P803.4	OTHER	-	-
+P803.5	NZ	-	carbon neutrality decarbonization scenario
+P803.6	BASE	-	-
+P803.7	OTHER	-	-
+P803.8	NZ	-	carbon neutrality decarbonization scenario
+P804.0	OTHER	L,T	-
+P805.0	BASE	-	-
+P805.1	OTHER	E	-
+P805.2	OTHER	E	-
+P806.0	OTHER	H	-
+P806.1	OTHER	-	-
+P806.2	OTHER	-	-
+P806.3	OTHER	T	-
+P806.4	OTHER	-	-
+P807.0	BASE	E	-
+P807.1	OTHER	R	-
+P807.2	LOWF	-	-
+P807.3	LOWF	N	-
+P808.0	OTHER	-	-
+P808.1	OTHER	-	-
+P808.2	OTHER	-	-
+P809.0	BASE	C	-
+P809.1	T2	C	limit the increase in the global mean temperature to no more than 2°C
+P810.0	BASE	L,N	-
+P810.1	T15	-	limit end-of-century warming to 1.5 °C
+P810.2	T2	C,H,J	Well-below 2 °C mitigation via global uniform carbon price
+P810.3	T2	-	Mitigation to 2 °C at end of century
+P810.4	OTHER	-	-
+P811.0	OTHER	-	-
+P811.1	OTHER	-	-
+P811.2	OTHER	-	-
+P811.3	OTHER	-	-
+P811.4	OTHER	-	-
+P811.5	OTHER	-	-
+P811.6	OTHER	-	-
+P811.7	OTHER	-	-
+P811.8	OTHER	-	-
+P812.0	OTHER	R	-
+P812.1	OTHER	R	-
+P812.2	OTHER	R	-
+P812.3	OTHER	R	-
+P813.0	OTHER	-	-
+P813.1	OTHER	-	-
+P813.2	OTHER	-	-
+P813.3	OTHER	-	-
+P813.4	OTHER	-	-
+P814.0	BASE	-	-
+P814.1	T2	-	consistent with the 2°C goal
+P814.2	T15	-	well below 1.5°C
+P814.3	BASE	-	-
+P814.4	OTHER	J,N	-
+P814.5	OTHER	N	-
+P814.6	OTHER	N	-
+P814.7	OTHER	R,C	-
+P814.8	OTHER	-	-
+P814.9	OTHER	-	-
+P814.10	OTHER	J	-
+P814.11	OTHER	J	-
+P814.12	OTHER	-	-
+P815.0	BASE	E	-
+P815.1	OTHER	E	-
+P815.2	OTHER	E	-
+P816.0	LOWF	L,C	-
+P816.1	OTHER	L,C	-
+P816.2	OTHER	L,C	-
+P817.0	BASE	-	-
+P817.1	BASE	-	-
+P817.2	BASE	-	-
+P817.3	OTHER	-	-
+P817.4	OTHER	-	-
+P817.5	OTHER	-	-
+P817.6	OTHER	-	-
+P817.7	OTHER	-	-
+P817.8	OTHER	-	-
+P818.0	BASE	E	-
+P818.1	LOWF	T	-
+P818.2	OTHER	T	-
+P819.0	OTHER	L	-
+P819.1	OTHER	L	-
+P819.2	OTHER	L	-
+P819.3	OTHER	L	-
+P820.0	BASE	-	-
+P820.1	OTHER	-	-
+P820.2	OTHER	-	-
+P820.3	OTHER	-	-
+P821.0	BASE	H	-
+P821.1	POL	H	current released and upcoming policies
+P821.2	NDC	-	Ambitious Pollution NDC Goals
+P821.3	NZ	H	China's net-zero CO2 emissions in 2060
+P821.4	T2	-	global warming limit of +2 °C
+P821.5	T15	H	limiting global warming to +1.5 °C
+P822.0	NZ	L	NZAP scenario of 100% renewable development by 2050
+P823.0	BASE	E	-
+P823.1	OTHER	E	-
+P823.2	OTHER	E	-
+P823.3	OTHER	E	-
+P823.4	OTHER	E	-
+P824.0	OTHER	E,L	-
+P824.1	OTHER	E,L	-
+P825.0	POL	N	government CO2 targets for the power sector to 2050
+P825.1	OTHER	C	-
+P825.2	OTHER	C	-
+P825.3	BASE	N	-
+P826.0	BASE	T,E	-
+P826.1	T15	O	must remain below the 1.5 ◦C target in all periods
+P826.2	T2	E,N,C	must remain below the 2.0 ◦C target in all periods
+P826.3	OTHER	T,C	-
+P826.4	LOWF	-	-
+P826.5	OTHER	-	-
+P826.6	OTHER	-	-
+P826.7	OTHER	-	-
+P827.0	BASE	E	-
+P827.1	NDC	E	IEA New Policy energy mix
+P827.2	OTHER	O	-
+P827.3	OTHER	O	-
+P828.0	OTHER	-	-
+P828.1	OTHER	C,E,T	-
+P828.2	OTHER	C,E,T	-
+P828.3	OTHER	C,E,T	-
+P828.4	OTHER	O	-
+P828.5	OTHER	-	-
+P828.6	OTHER	C,E,T	-
+P828.7	OTHER	C,E,T	-
+P828.8	OTHER	-	-
+P828.9	OTHER	-	-
+P829.0	BASE	-	-
+P829.1	T2	T	2°C scenario, linear extrapolation
+P829.2	T2	T	2°C policy basket, emissions decaying exponentially to zero after 2050
+P829.3	T2	T	2°C policy basket, emissions decaying to 0.5 GtC residual
+P830.0	BASE	N	-
+P830.1	NDC	N	implementation of NDCs until 2030 with gradual strengthening
+P830.2	T2	N	stay within a well-below-2°C carbon budget without overshoot
+P830.3	T2	C	keep warming well below 2°C without overshoot
+P831.0	NZ	-	Net zero LULUCF emissions by 2030
+P831.1	OTHER	E	-
+P831.2	BASE	-	-
+P832.0	OTHER	-	-
+P832.1	OTHER	-	-
+P833.0	BASE	T	-
+P833.1	OTHER	T	-
+P833.2	OTHER	-	-
+P833.3	OTHER	-	-
+P833.4	OTHER	-	-
+P833.5	OTHER	C	-
+P833.6	OTHER	-	-
+P833.7	OTHER	-	-
+P834.0	BASE	E	-
+P834.1	OTHER	E	-
+P834.2	OTHER	E	-
+P835.0	T15	L	warming: 1.5 °C
+P835.1	T15	O	warming: 1.5 °C
+P835.2	T15	O	warming: 1.5 °C
+P835.3	T15	O	warming: 1.5 °C
+P835.4	OTHER	J	-
+P835.5	OTHER	O	-
+P835.6	OTHER	O	-
+P835.7	OTHER	O	-
+P836.0	OTHER	-	-
+P836.1	NZ	J	to reach carbon neutrality by 2050
+P836.2	OTHER	J	-
+P837.0	T15	H,T	1.5 °C pathway
+P837.1	BASE	-	-
+P837.2	OTHER	H	-
+P838.0	BASE	T	-
+P838.1	BASE	T	-
+P838.2	BASE	T	-
+P838.3	BASE	T	-
+P838.4	OTHER	-	-
+P839.0	BASE	E	-
+P839.1	OTHER	-	-
+P839.2	OTHER	-	-
+P839.3	OTHER	-	-
+P840.0	BASE	-	-
+P840.1	NDC	N	India meets its Nationally Determined Contribution
+P840.2	T2	-	Mitigation consistent with a 2 °C regime with actions starting early
+P840.3	T2	-	Mitigation consistent with a 2 °C regime with actions delayed until after 2030
+P840.4	T2	C	Deeper mitigation consistent with a well below 2 °C regime
+P841.0	BASE	O	-
+P841.1	LOWF	O	-
+P841.2	OTHER	O	-
+P841.3	OTHER	O	-
+P841.4	BASE	O,N	-
+P842.0	OTHER	E	-
+P842.1	OTHER	E	-
+P842.2	OTHER	E	-
+P842.3	OTHER	E	-
+P843.0	OTHER	E	-
+P843.1	OTHER	-	-
+P843.2	OTHER	L	-
+P843.3	OTHER	-	-
+P844.0	BASE	J	-
+P845.0	OTHER	-	-
+P845.1	OTHER	-	-
+P845.2	OTHER	-	-
+P845.3	OTHER	-	-
+P846.0	OTHER	E,N	-
+P846.1	OTHER	-	-
+P846.2	T2	-	Cost-effective 2 °C from 2020
+P846.3	T2	-	Cost-effective 2 °C starting from 2030
+P846.4	BASE	-	-
+P846.5	NDC	-	NDC implementation with continued effort after 2030
+P847.0	OTHER	C	-
+P847.1	OTHER	-	-
+P847.2	OTHER	C	-
+P847.3	OTHER	-	-
+P847.4	BASE	-	-
+P848.0	OTHER	N	-
+P848.1	OTHER	N	-
+P848.2	OTHER	-	-
+P848.3	OTHER	-	-
+P849.0	BASE	L	-
+P849.1	OTHER	L	-
+P850.0	OTHER	E,H	-
+P850.1	OTHER	E,H	-
+P850.2	OTHER	E,H	-
+P850.3	OTHER	E,H	-
+P850.4	OTHER	E,H	-
+P850.5	OTHER	-	-
+P850.6	OTHER	-	-
+P850.7	OTHER	E,H	-
+P851.0	BASE	-	-
+P851.1	BASE	R,L	-
+P851.2	BASE	R	-
+P851.3	OTHER	R,C	-
+P851.4	OTHER	R,C	-
+P851.5	OTHER	E,C	-
+P851.6	OTHER	C	-
+P851.7	OTHER	R,C	-
+P851.8	OTHER	R,C	-
+P851.9	OTHER	R	-
+P851.10	OTHER	R,C	-
+P852.0	BASE	-	-
+P852.1	OTHER	-	-
+P852.2	NZ	E	2050 GHG UK forestry value chain
+P852.3	NZ	E	2050 GHG UK forestry value chain
+P852.4	OTHER	-	-
+P852.5	NZ	-	2050 GHG UK forestry value chain
+P852.6	NZ	E	2050 GHG UK forestry value chain
+P852.7	OTHER	-	-
+P853.0	LOWF	N	-
+P853.1	LOWF	N	-
+P853.2	LOWF	N	-
+P853.3	LOWF	N	-
+P853.4	OTHER	N	-
+P853.5	OTHER	N	-
+P853.6	OTHER	N	-
+P853.7	OTHER	N	-
+P853.8	OTHER	N	-
+P853.9	OTHER	N	-
+P853.10	OTHER	N	-
+P853.11	OTHER	N	-
+P854.0	BASE	T	-
+P854.1	BASE	N,E	-
+P854.2	BASE	N,O	-
+P854.3	BASE	N	-
+P854.4	BASE	N,E,T	-
+P854.5	BASE	-	-
+P854.6	OTHER	E	-
+P854.7	LOWF	E	-
+P855.0	OTHER	C	-
+P855.1	OTHER	C	-
+P855.2	OTHER	J	-
+P855.3	OTHER	J	-
+P856.0	BASE	-	-
+P856.1	BASE	-	-
+P856.2	T15	J	1.5-degree target by 2100
+P856.3	T15	J	1.5-degree target by 2100
+P856.4	T15	J	1.5-degree target by 2100
+P856.5	T2	-	in line with 2 degrees of warming
+P857.0	T15	L	warming: 1.5 °C
+P857.1	T15	-	limiting warming to 1.5 °C
+P857.2	T15	-	limiting warming to 1.5 °C
+P857.3	T15	-	limiting warming to 1.5 °C
+P858.0	BASE	R	-
+P858.1	POL	R	Built-up land scale controlled per Beijing urban plan
+P858.2	OTHER	R	-
+P859.0	OTHER	T	-
+P859.1	OTHER	O	-
+P859.2	LOWF	T	-
+P860.0	NZ	H	carbon-neutrality-by-2060 emissions over China
+P861.0	OTHER	-	-
+P861.1	OTHER	-	-
+P861.2	OTHER	-	-
+P861.3	OTHER	-	-
+P861.4	OTHER	-	-
+P862.0	POL	N	PRODESEN plans for plant retirement and installation
+P862.1	OTHER	N	-
+P862.2	OTHER	N	-
+P862.3	OTHER	N	-
+P862.4	OTHER	N	-
+P863.0	LOWF	E	-
+P863.1	OTHER	E	-
+P864.0	BASE	-	-
+P864.1	OTHER	O	-
+P864.2	T2	O	limiting warming to 2 °C
+P865.0	T15	T	in line with keeping warming below 1.5°C in 2100
+P865.1	T2	T	keeping warming below 2°C during the whole 21st century
+P865.2	LOWF	-	-
+P865.3	OTHER	-	-
+P865.4	OTHER	-	-
+P865.5	OTHER	-	-
+P866.0	OTHER	C	-
+P866.1	OTHER	C	-
+P866.2	OTHER	-	-
+P866.3	OTHER	C	-
+P867.0	OTHER	-	-
+P867.1	BASE	-	-
+P867.2	OTHER	-	-
+P867.3	OTHER	-	-
+P868.0	BASE	-	-
+P868.1	T2	C	2 °C with greater than 66% lik
+P868.2	T2	L	2 °C with greater than 66% lik
+P869.0	OTHER	C	-
+P869.1	OTHER	C	-
+P870.0	OTHER	-	-
+P870.1	OTHER	-	-
+P870.2	OTHER	E	-
+P870.3	OTHER	E	-
+P870.4	OTHER	E	-
+P870.5	OTHER	-	-
+P870.6	BASE	-	-
+P870.7	OTHER	-	-
+P870.8	OTHER	T	-
+P870.9	OTHER	T	-
+P871.0	OTHER	T	-
+P872.0	BASE	-	-
+P872.1	OTHER	T	-
+P872.2	T2	T	Temperature constrained not to exceed 2 °C above preindustrial
+P872.3	OTHER	-	-
+P872.4	NDC	-	Copenhagen Accord emission reductions
+P873.0	OTHER	R	-
+P873.1	OTHER	R	-
+P873.2	OTHER	C	-
+P873.3	OTHER	R,C	-
+P874.0	OTHER	E	-
+P874.1	OTHER	T	-
+P874.2	OTHER	E	-
+P874.3	OTHER	-	-
+P874.4	OTHER	-	-
+P874.5	OTHER	-	-
+P874.6	OTHER	-	-
+P874.7	T15	-	peak temperature increase of 1.49°C in line with Paris Agreement targets
+P874.8	OTHER	-	-
+P875.0	BASE	O	-
+P875.1	OTHER	O	-
+P875.2	NZ	O	carbon neutrality by 2060
+P875.3	NZ	O	carbon neutrality by 2050
+P876.0	BASE	-	-
+P876.1	OTHER	-	-
+P876.2	OTHER	-	-
+P876.3	OTHER	L	-
+P877.0	BASE	R	-
+P877.1	OTHER	R	-
+P877.2	OTHER	R	-
+P877.3	OTHER	R	-
+P877.4	OTHER	R	-
+P877.5	OTHER	R	-
+P878.0	OTHER	E	-
+P879.0	OTHER	-	-
+P879.1	BASE	-	-
+P879.2	OTHER	T	-
+P879.3	OTHER	T	-
+P879.4	OTHER	-	-
+P880.0	OTHER	E	-
+P880.1	OTHER	E	-
+P880.2	OTHER	E	-
+P881.0	T2	R,L	compliant with the Paris 2 °C target
+P881.1	OTHER	R,L	-
+P882.0	OTHER	T	-
+P882.1	T2	T	warming: target 2.0°C
+P882.2	OTHER	T	-
+P883.0	BASE	L	-
+P883.1	BASE	-	-
+P883.2	NZ	L	Full NDC and LT-LEDS implementation, net-zero pledges by mid-century
+P883.3	NZ	-	Net-zero pledges plus adaptive cooling
+P884.0	BASE	O	-
+P885.0	T15	E	limits warming to 1.5 ◦C
+P885.1	T2	E	limits warming to 2 ◦C
+P886.0	OTHER	N	-
+P886.1	OTHER	-	-
+P887.0	OTHER	E	-
+P887.1	OTHER	-	-
+P887.2	OTHER	N	-
+P887.3	OTHER	-	-
+P888.0	T15	E	likely to bring back warming to below 1.5 ◦C by 2100
+P888.1	T2	E	likely to avoid 2 ◦C
+P888.2	OTHER	E	-
+P888.3	OTHER	-	-
+P888.4	OTHER	-	-
+P889.0	NZ	-	2060 GHG Sweden
+P889.1	NZ	-	2060 GHG Sweden
+P889.2	NZ	-	2060 GHG Sweden
+P889.3	NZ	-	2060 GHG Sweden
+P890.0	BASE	E	-
+P890.1	OTHER	E	-
+P890.2	OTHER	E	-
+P890.3	OTHER	E	-
+P891.0	OTHER	R,L,J	-
+P891.1	OTHER	R,L	-
+P891.2	OTHER	E,R,J	-
+P891.3	OTHER	L	-
+P892.0	OTHER	N,E	-
+P892.1	OTHER	N	-
+P892.2	OTHER	N,E	-
+P893.0	OTHER	O	-
+P893.1	OTHER	O	-
+P893.2	OTHER	O	-
+P893.3	OTHER	O	-
+P894.0	BASE	T	-
+P894.1	OTHER	-	-
+P894.2	T2	-	keeping warming within 2°C
+P894.3	OTHER	E	-
+P894.4	OTHER	E	-
+P895.0	OTHER	O	-
+P896.0	LOWF	E,C	-
+P896.1	OTHER	C	-
+P896.2	OTHER	E,C	-
+P897.0	BASE	-	-
+P897.1	T15	-	warming: 1.5 ˚C
+P897.2	OTHER	-	-
+P897.3	T15	-	warming: 1.5 ˚C
+P897.4	OTHER	-	-
+P897.5	T15	-	warming: 1.5 ˚C
+P898.0	OTHER	C,E	-
+P899.0	OTHER	E	-
+P899.1	OTHER	E,T	-
+P899.2	OTHER	-	-
+P899.3	OTHER	R	-

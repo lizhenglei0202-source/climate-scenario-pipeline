@@ -1,0 +1,730 @@
+P0.0	OTHER	R	-
+P0.1	OTHER	O	-
+P0.2	OTHER	R	-
+P1.0	POL	E,N	55% GHG reduction goal established by the EU Climate Law
+P2.0	BASE	E	-
+P2.1	OTHER	-	-
+P2.2	OTHER	-	-
+P2.3	OTHER	E	-
+P2.4	OTHER	E	-
+P2.5	OTHER	E	-
+P2.6	OTHER	-	-
+P2.7	OTHER	E	-
+P2.8	OTHER	E	-
+P2.9	OTHER	-	-
+P2.10	OTHER	E	-
+P3.0	OTHER	J	-
+P3.1	OTHER	J,L	-
+P3.2	OTHER	-	-
+P3.3	OTHER	-	-
+P3.4	OTHER	-	-
+P3.5	BASE	J	-
+P3.6	BASE	J	-
+P3.7	OTHER	L	-
+P3.8	OTHER	J	-
+P3.9	OTHER	J	-
+P3.10	OTHER	R	-
+P3.11	OTHER	J	-
+P3.12	OTHER	R,J	-
+P3.13	OTHER	J,O	-
+P4.0	BASE	N	-
+P4.1	OTHER	N,C	-
+P4.2	OTHER	C	-
+P4.3	OTHER	N,C	-
+P5.0	BASE	-	-
+P5.1	OTHER	-	-
+P5.2	NDC	-	INDC emission constraints to 2030
+P5.3	NDC	-	Variant INDC pathway to 450 ppm CO2e
+P6.0	BASE	J	-
+P6.1	T2	J	well below 2 °C
+P6.2	OTHER	-	-
+P6.3	OTHER	C	-
+P6.4	OTHER	C	-
+P6.5	OTHER	-	-
+P6.6	OTHER	-	-
+P6.7	OTHER	-	-
+P6.8	OTHER	-	-
+P6.9	OTHER	T	-
+P7.0	BASE	L,R	-
+P7.1	OTHER	E	-
+P7.2	OTHER	R	-
+P7.3	OTHER	R	-
+P8.0	OTHER	-	-
+P8.1	OTHER	-	-
+P8.2	OTHER	-	-
+P8.3	OTHER	-	-
+P9.0	OTHER	-	-
+P9.1	OTHER	-	-
+P9.2	OTHER	-	-
+P9.3	OTHER	-	-
+P9.4	OTHER	-	-
+P10.0	BASE	H	-
+P10.1	OTHER	H	-
+P10.2	OTHER	H	-
+P11.0	BASE	E	-
+P11.1	OTHER	E	-
+P11.2	OTHER	E	-
+P11.3	OTHER	-	-
+P11.4	OTHER	E	-
+P12.0	OTHER	-	-
+P12.1	OTHER	-	-
+P12.2	OTHER	-	-
+P12.3	T2	-	climate goals set in the Paris Agreement
+P13.0	LOWF	R	-
+P13.1	OTHER	L	-
+P13.2	OTHER	R	-
+P14.0	OTHER	-	-
+P14.1	OTHER	-	-
+P15.0	OTHER	-	-
+P15.1	OTHER	-	-
+P15.2	OTHER	-	-
+P16.0	OTHER	C	-
+P16.1	OTHER	-	-
+P16.2	OTHER	-	-
+P16.3	OTHER	J	-
+P16.4	OTHER	C	-
+P16.5	OTHER	C	-
+P16.6	OTHER	-	-
+P16.7	OTHER	-	-
+P16.8	OTHER	-	-
+P16.9	OTHER	-	-
+P17.0	BASE	T	-
+P17.1	BASE	T	-
+P18.0	BASE	T,J	-
+P18.1	OTHER	T,J	-
+P19.0	BASE	R	-
+P19.1	OTHER	R	-
+P19.2	OTHER	R	-
+P19.3	OTHER	R	-
+P20.0	OTHER	-	-
+P20.1	OTHER	-	-
+P21.0	POL	L	NEC Directive and FitFor55) are implemented
+P21.1	BASE	-	-
+P21.2	OTHER	L	-
+P22.0	OTHER	-	-
+P22.1	OTHER	-	-
+P22.2	OTHER	-	-
+P23.0	BASE	-	-
+P23.1	BASE	-	-
+P23.2	BASE	-	-
+P23.3	T2	-	66% chance below 2 °C
+P23.4	T2	-	66% chance below 2 °C
+P23.5	OTHER	-	-
+P23.6	OTHER	-	-
+P23.7	OTHER	-	-
+P24.0	T15	T	RCP4.5 with a 1.5 ◦C target
+P24.1	T2	-	RCP4.5 with a 2 ◦C target
+P24.2	T15	T	RCP8.5 with a 1.5 ◦C target
+P24.3	T2	-	RCP8.5 with a 2 ◦C target
+P24.4	OTHER	-	-
+P24.5	OTHER	-	-
+P24.6	T15	-	a world where 1.5 ◦C was obtained without the use of geoengineering
+P24.7	OTHER	-	-
+P24.8	OTHER	-	-
+P25.0	POL	O	National Integrated Energy and Climate Plan target scenario
+P25.1	POL	O,L	NIECP target scenario (77.5% renewables, no coal)
+P26.0	BASE	N	-
+P26.1	BASE	N	-
+P26.2	BASE	N	-
+P26.3	BASE	N	-
+P26.4	BASE	N	-
+P27.0	BASE	-	-
+P27.1	T15	N	1.5°C pathway with 500 GtCO2 peak budget
+P27.2	T15	-	1.5°C pathway with 500 GtCO2 peak budget
+P27.3	T2	-	Well-below 2°C pathway with 900 GtCO2 budget
+P27.4	T2	-	Well-below 2°C pathway with 900 GtCO2 budget
+P28.0	BASE	-	-
+P28.1	NDC	-	NDC targets and coal PAMs
+P28.2	OTHER	C	-
+P29.0	OTHER	C	-
+P29.1	OTHER	C	-
+P29.2	OTHER	-	-
+P29.3	OTHER	-	-
+P30.0	OTHER	-	-
+P30.1	OTHER	N,T	-
+P30.2	OTHER	N	-
+P31.0	BASE	E	-
+P31.1	OTHER	N	-
+P31.2	OTHER	N,C	-
+P32.0	LOWF	E	-
+P32.1	OTHER	E	-
+P32.2	OTHER	E	-
+P32.3	OTHER	E	-
+P33.0	BASE	-	-
+P33.1	NDC	-	full achievement of both conditional and unconditional NDC targets
+P33.2	NDC,NZ	-	NDCs to 2030, then linear reductions toward announced net-zero targets
+P33.3	NZ	-	Immediate implementation of announced net-zero targets
+P33.4	T15	-	our 1.5◦C scenario assumes a cost-effective achievement
+P34.0	BASE	-	-
+P34.1	OTHER	-	-
+P34.2	OTHER	E	-
+P34.3	OTHER	O	-
+P34.4	OTHER	E	-
+P34.5	OTHER	-	-
+P35.0	LOWF	-	-
+P35.1	LOWF	-	-
+P35.2	OTHER	-	-
+P35.3	OTHER	-	-
+P35.4	OTHER	-	-
+P35.5	OTHER	-	-
+P36.0	LOWF	E	-
+P36.1	OTHER	-	-
+P36.2	OTHER	-	-
+P36.3	OTHER	-	-
+P36.4	OTHER	N	-
+P37.0	BASE	-	-
+P37.1	BASE	-	-
+P37.2	OTHER	-	-
+P37.3	OTHER	C	-
+P37.4	OTHER	-	-
+P37.5	OTHER	C	-
+P38.0	BASE	-	-
+P38.1	OTHER	T	-
+P38.2	OTHER	-	-
+P38.3	OTHER	-	-
+P38.4	OTHER	-	-
+P38.5	OTHER	-	-
+P39.0	BASE	T	-
+P39.1	OTHER	-	-
+P39.2	BASE	-	-
+P39.3	T2	-	Historical Trends and 2C scenarios
+P40.0	OTHER	L	-
+P40.1	OTHER	L	-
+P40.2	OTHER	R	-
+P40.3	OTHER	R	-
+P40.4	OTHER	R	-
+P40.5	OTHER	L	-
+P40.6	OTHER	R,L	-
+P40.7	OTHER	R	-
+P40.8	OTHER	R	-
+P40.9	OTHER	L	-
+P40.10	OTHER	-	-
+P41.0	BASE	N,C	-
+P41.1	OTHER	N	-
+P41.2	OTHER	-	-
+P41.3	OTHER	C	-
+P41.4	OTHER	C	-
+P41.5	OTHER	N,C	-
+P41.6	OTHER	N,C	-
+P42.0	OTHER	-	-
+P42.1	OTHER	-	-
+P43.0	OTHER	T,L	-
+P44.0	BASE	-	-
+P44.1	T2	-	2 °C-compatible scenarios
+P44.2	T15	-	1.5 °C-compatible scenarios
+P45.0	T2	C,J	global mean temperature increase is capped below 2 °C
+P45.1	BASE	-	-
+P45.2	OTHER	J	-
+P45.3	OTHER	J	-
+P46.0	BASE	-	-
+P46.1	OTHER	-	-
+P46.2	OTHER	-	-
+P46.3	OTHER	-	-
+P47.0	BASE	J	-
+P47.1	BASE	-	-
+P47.2	BASE	J	-
+P47.3	OTHER	-	-
+P47.4	OTHER	-	-
+P47.5	LOWF	-	-
+P47.6	OTHER	T	-
+P47.7	OTHER	-	-
+P47.8	OTHER	-	-
+P47.9	OTHER	-	-
+P47.10	OTHER	-	-
+P47.11	OTHER	-	-
+P48.0	OTHER	-	-
+P49.0	BASE	L	-
+P49.1	OTHER	L	-
+P49.2	OTHER	L	-
+P50.0	OTHER	E	-
+P50.1	OTHER	E	-
+P51.0	OTHER	H	-
+P51.1	OTHER	-	-
+P51.2	OTHER	-	-
+P52.0	OTHER	N	-
+P52.1	OTHER	-	-
+P52.2	OTHER	-	-
+P53.0	BASE	E,C	-
+P53.1	POL	E	GHG emissions 20% below 2006 levels by 2020 (Climate Change Action Plan)
+P53.2	POL	E	following the Energy Strategy for the Yukon
+P53.3	POL	-	the targets for both GHG emissions and the renewable energy supply would be met
+P54.0	OTHER	-	-
+P54.1	OTHER	-	-
+P54.2	OTHER	N	-
+P54.3	OTHER	N	-
+P55.0	OTHER	-	-
+P55.1	OTHER	R	-
+P55.2	OTHER	-	-
+P56.0	OTHER	N	-
+P57.0	BASE	-	-
+P57.1	T2	T	In the case of our 2 °C Scenario
+P57.2	T15	T,E	1.5 °C Scenario in this study
+P58.0	BASE	N	-
+P58.1	T15,NZ	N	aims at 1.5 °C and climate neutrality
+P59.0	LOWF	R	-
+P59.1	OTHER	R	-
+P59.2	OTHER	L,R	-
+P60.0	POL	J	health under SNBC ambition
+P60.1	OTHER	J	-
+P60.2	BASE	-	-
+P60.3	OTHER	J	-
+P60.4	OTHER	J	-
+P61.0	BASE	N	-
+P61.1	OTHER	N	-
+P61.2	OTHER	N	-
+P61.3	LOWF	N	-
+P61.4	LOWF	N	-
+P62.0	T15	J	for a 1.5 °C median transient warming limit by 2100
+P62.1	T2	J	for a 2.0 °C median transient warming limit by 2100
+P62.2	OTHER	-	-
+P62.3	OTHER	-	-
+P62.4	BASE	J	-
+P63.0	T15	E,R	limit warming to 1.5 °C (>50%) with limited overshoot
+P63.1	T15	-	return warming to 1.5 °C (>50%) after a high overshoot
+P63.2	T2	-	limit warming to 2 °C (>67%)
+P64.0	BASE	R	-
+P64.1	OTHER	R	-
+P64.2	OTHER	R	-
+P64.3	OTHER	R	-
+P64.4	OTHER	R	-
+P65.0	OTHER	N	-
+P65.1	OTHER	N	-
+P66.0	BASE	T	-
+P66.1	OTHER	T	-
+P67.0	BASE	N	-
+P67.1	NDC	-	Baseline plus Copenhagen/Cancun pledges
+P67.2	OTHER	N,E	-
+P67.3	T2	-	carbon price consistent with the 2 °C target
+P68.0	OTHER	T	-
+P68.1	OTHER	T	-
+P68.2	OTHER	-	-
+P68.3	OTHER	T	-
+P69.0	OTHER	C	-
+P69.1	OTHER	C	-
+P69.2	OTHER	-	-
+P69.3	BASE	T	-
+P69.4	OTHER	-	-
+P69.5	OTHER	T	-
+P69.6	OTHER	-	-
+P69.7	OTHER	-	-
+P69.8	OTHER	-	-
+P69.9	OTHER	-	-
+P69.10	OTHER	O	-
+P70.0	OTHER	N	-
+P70.1	OTHER	N	-
+P71.0	BASE	-	-
+P71.1	T2	-	consistent with 2 °C warming
+P71.2	OTHER	-	-
+P72.0	BASE	-	-
+P72.1	OTHER	N	-
+P72.2	OTHER	C	-
+P72.3	OTHER	-	-
+P72.4	OTHER	-	-
+P72.5	OTHER	E	-
+P72.6	OTHER	-	-
+P72.7	OTHER	C	-
+P72.8	OTHER	-	-
+P73.0	T15	J	UN 1.5 °C warming target
+P73.1	T2	-	UN 2 °C warming target
+P73.2	NDC	J	current UN national-level mitigation commitments (NDCs)
+P73.3	OTHER	J	-
+P73.4	LOWF	-	-
+P73.5	OTHER	-	-
+P73.6	OTHER	-	-
+P73.7	OTHER	-	-
+P73.8	OTHER	-	-
+P74.0	POL	-	following the Portuguese energy plan
+P74.1	OTHER	-	-
+P74.2	OTHER	O	-
+P74.3	OTHER	O	-
+P75.0	OTHER	R	-
+P75.1	NDC	R	Forestation limited to national policy commitments
+P75.2	OTHER	R	-
+P76.0	OTHER	-	-
+P76.1	OTHER	-	-
+P76.2	OTHER	H	-
+P76.3	OTHER	H	-
+P77.0	OTHER	N,E	-
+P77.1	OTHER	N,E	-
+P77.2	OTHER	N,E	-
+P78.0	OTHER	O	-
+P79.0	BASE	-	-
+P79.1	OTHER	H	-
+P79.2	OTHER	H	-
+P79.3	OTHER	H	-
+P80.0	BASE	N	-
+P80.1	OTHER	-	-
+P80.2	OTHER	N	-
+P80.3	OTHER	N	-
+P81.0	NDC	E	Full implementation of conditional and unconditional NDCs
+P81.1	NDC	T	Only unconditional NDC targets are implemented
+P81.2	OTHER	-	-
+P81.3	OTHER	-	-
+P81.4	NDC	-	Eight 2030-NDC-only cases
+P81.5	OTHER	T	-
+P81.6	BASE	-	-
+P81.7	BASE	-	-
+P81.8	NDC	T	IEA Stated Policy Scenario
+P81.9	NDC	E	IEA Announced Pledges Scenario
+P81.10	NDC	-	successive national pledges
+P82.0	LOWF	H	-
+P82.1	OTHER	H	-
+P82.2	OTHER	H	-
+P83.0	OTHER	-	-
+P84.0	BASE	E	-
+P84.1	BASE	-	-
+P84.2	POL	-	reduce GHG emissions by 80% by 2050 from 1990
+P84.3	POL	-	reduce GHG emissions by 80% by 2050 from 1990
+P84.4	POL	-	reduce GHG emissions by 80% by 2050 from 1990
+P84.5	POL	-	reduce GHG emissions by 80% by 2050 from 1990
+P85.0	OTHER	-	-
+P85.1	OTHER	-	-
+P85.2	OTHER	-	-
+P85.3	OTHER	-	-
+P85.4	OTHER	-	-
+P86.0	T15	N	a 60% chance of containing warming below 1.5 °C
+P86.1	T2	N	lower than 2°C with a 60% chance
+P86.2	BASE	N	-
+P86.3	OTHER	-	-
+P87.0	OTHER	T	-
+P87.1	OTHER	T	-
+P88.0	OTHER	-	-
+P88.1	OTHER	-	-
+P88.2	OTHER	-	-
+P88.3	OTHER	-	-
+P88.4	OTHER	-	-
+P88.5	OTHER	-	-
+P88.6	OTHER	N	-
+P88.7	OTHER	N	-
+P88.8	OTHER	N	-
+P89.0	NDC	E	Country and regional NDC commitments translated into 2030 direct GHG emissions
+P89.1	BASE	-	-
+P89.2	BASE	E	-
+P90.0	OTHER	-	-
+P90.1	OTHER	T	-
+P90.2	OTHER	-	-
+P91.0	BASE	J	-
+P91.1	NDC	-	Mitigation following China's NDC
+P91.2	OTHER	-	-
+P91.3	OTHER	-	-
+P91.4	OTHER	-	-
+P92.0	OTHER	-	-
+P92.1	OTHER	-	-
+P92.2	OTHER	-	-
+P92.3	OTHER	-	-
+P92.4	OTHER	-	-
+P93.0	OTHER	E	-
+P93.1	OTHER	E	-
+P93.2	OTHER	E	-
+P93.3	OTHER	E	-
+P94.0	NDC	L	Countries' NDC and long-term strategy CDR pledges implemented
+P95.0	OTHER	-	-
+P95.1	OTHER	C	-
+P95.2	OTHER	-	-
+P95.3	OTHER	-	-
+P95.4	OTHER	C	-
+P95.5	OTHER	-	-
+P96.0	LOWF	-	-
+P96.1	OTHER	-	-
+P96.2	OTHER	-	-
+P96.3	OTHER	-	-
+P96.4	OTHER	-	-
+P97.0	OTHER	N,C	-
+P97.1	OTHER	-	-
+P97.2	OTHER	-	-
+P97.3	OTHER	C	-
+P97.4	OTHER	-	-
+P97.5	OTHER	-	-
+P97.6	OTHER	-	-
+P97.7	OTHER	-	-
+P97.8	OTHER	-	-
+P97.9	OTHER	-	-
+P97.10	OTHER	-	-
+P97.11	OTHER	-	-
+P98.0	BASE	-	-
+P98.1	OTHER	T	-
+P99.0	OTHER	-	-
+P99.1	BASE	J	-
+P99.2	BASE	J	-
+P100.0	BASE	-	-
+P100.1	OTHER	-	-
+P100.2	OTHER	E	-
+P100.3	OTHER	E	-
+P100.4	OTHER	-	-
+P100.5	OTHER	-	-
+P100.6	OTHER	-	-
+P100.7	OTHER	E	-
+P101.0	BASE	O	-
+P101.1	OTHER	-	-
+P101.2	OTHER	-	-
+P101.3	OTHER	-	-
+P101.4	OTHER	-	-
+P101.5	OTHER	-	-
+P101.6	OTHER	-	-
+P101.7	OTHER	-	-
+P101.8	OTHER	-	-
+P101.9	OTHER	-	-
+P102.0	OTHER	N	-
+P103.0	OTHER	N	-
+P103.1	OTHER	-	-
+P103.2	OTHER	N	-
+P104.0	BASE	E	-
+P104.1	OTHER	E	-
+P104.2	OTHER	E	-
+P104.3	OTHER	E	-
+P105.0	OTHER	T	-
+P105.1	OTHER	T,C	-
+P105.2	OTHER	T,C	-
+P105.3	T2	-	temperature constraint of 1.75 ◦C as representative of the UN Paris Agreement goal
+P105.4	T2	C	temperature constraint of 1.75 ◦C as representative of the UN Paris Agreement goal
+P105.5	T2	C	temperature constraint of 1.75 ◦C as representative of the UN Paris Agreement goal
+P106.0	OTHER	J	-
+P106.1	OTHER	J	-
+P107.0	BASE	-	-
+P107.1	NDC	C	Emissions in line with submitted NDCs
+P107.2	T2	J	consistent with well below 2 °C
+P107.3	T15	C	consistent with 1.5 °C
+P107.4	OTHER	-	-
+P107.5	OTHER	-	-
+P107.6	OTHER	-	-
+P108.0	BASE	-	-
+P108.1	T15	C	Carbon-price mitigation consistent with 1.5 °C
+P108.2	T2	C	Carbon-price mitigation consistent with 2 °C
+P109.0	BASE	L	-
+P109.1	OTHER	C	-
+P109.2	OTHER	L	-
+P109.3	OTHER	C	-
+P109.4	OTHER	C	-
+P109.5	OTHER	-	-
+P109.6	OTHER	-	-
+P110.0	OTHER	T	-
+P111.0	OTHER	N,C	-
+P111.1	OTHER	-	-
+P111.2	OTHER	-	-
+P112.0	BASE	H	-
+P112.1	POL	H	Meets the Climate Change Act target with limited nuclear increase
+P112.2	POL	H	Meets the Climate Change Act target without policy constraint
+P112.3	OTHER	H	-
+P113.0	BASE	H,T	-
+P113.1	NDC	E	Existing measures committed in Bangladesh's NDC
+P113.2	NDC	-	Existing plus additional NDC measures
+P113.3	NDC	E	Adds potential NDC measures
+P113.4	NDC	H	All NDC measures plus National SLCP Action Plan measures
+P114.0	BASE	-	-
+P114.1	OTHER	E	-
+P114.2	OTHER	N,E	-
+P114.3	BASE	-	-
+P114.4	POL	E,N	reflecting Singapore's objective to phase out internal-combustion vehicles
+P114.5	OTHER	E	-
+P114.6	OTHER	E	-
+P114.7	OTHER	-	-
+P114.8	OTHER	-	-
+P114.9	T15	E	a budget consistent with warming below 1.5 °C
+P114.10	T2	E	a budget consistent with warming below 2 °C
+P115.0	OTHER	N	-
+P115.1	OTHER	N	-
+P115.2	OTHER	N	-
+P116.0	BASE	L	-
+P116.1	BASE	L	-
+P116.2	OTHER	L	-
+P117.0	BASE	R	-
+P117.1	OTHER	R	-
+P117.2	OTHER	C	-
+P117.3	OTHER	C	-
+P117.4	OTHER	C	-
+P117.5	OTHER	C	-
+P117.6	BASE	C	-
+P117.7	OTHER	C	-
+P117.8	OTHER	C	-
+P117.9	OTHER	C	-
+P117.10	OTHER	C	-
+P117.11	OTHER	C	-
+P118.0	LOWF	T	-
+P118.1	OTHER	T	-
+P118.2	OTHER	T	-
+P119.0	BASE	-	-
+P119.1	OTHER	-	-
+P119.2	OTHER	-	-
+P119.3	OTHER	-	-
+P119.4	OTHER	-	-
+P119.5	OTHER	-	-
+P120.0	OTHER	L	-
+P120.1	OTHER	-	-
+P120.2	OTHER	L	-
+P120.3	BASE	L	-
+P120.4	T2	L	well below 2 °C
+P120.5	OTHER	L	-
+P120.6	OTHER	L	-
+P120.7	OTHER	L	-
+P121.0	T15	-	AR6 1.5 °C scenarios without overshoot
+P121.1	T15	O	AR6 1.5 °C scenarios with temperature overshoot
+P121.2	OTHER	-	-
+P122.0	T15	R	SSP-based global targets limiting warming to below 1.5◦C
+P122.1	T2	R	SSP-based global targets limiting warming to below 2◦C
+P122.2	OTHER	R	-
+P122.3	BASE	R	-
+P123.0	POL	E,O	City transport action-plan modal-share targets almost achieved
+P123.1	OTHER	E	-
+P123.2	T2	E	contribution towards achieving the 2 ◦C target
+P124.0	OTHER	-	-
+P124.1	OTHER	-	-
+P124.2	OTHER	O	-
+P124.3	OTHER	O	-
+P124.4	OTHER	-	-
+P124.5	OTHER	-	-
+P124.6	OTHER	-	-
+P124.7	OTHER	-	-
+P124.8	OTHER	-	-
+P124.9	OTHER	-	-
+P124.10	OTHER	-	-
+P124.11	OTHER	O	-
+P125.0	OTHER	-	-
+P125.1	T15	J	50% chance of staying below 1.5 °C relative to pre-industrial in 2100
+P125.2	T2	J	50% chance of staying below 2 °C relative to pre-industrial in 2100
+P125.3	OTHER	-	-
+P125.4	NDC	J	Current nationally determined contributions (pledges)
+P125.5	NDC	-	Around 30% of the NDCs are not met
+P125.6	BASE	-	-
+P126.0	BASE	-	-
+P126.1	OTHER	-	-
+P126.2	OTHER	-	-
+P126.3	OTHER	-	-
+P126.4	OTHER	E	-
+P126.5	T15	-	1.5 °c climate ambition with no additional demand-side policies
+P126.6	T15	-	1.5 °c climate ambition with activity-focused demand-side policies
+P126.7	T15	-	1.5 °c climate ambition with technology-optimizing efficiency policies
+P126.8	T15	-	1.5 °c climate ambition with electrification-focused policies
+P126.9	T15	-	1.5 °c climate ambition with all interventions combined
+P127.0	LOWF	-	-
+P127.1	BASE	-	-
+P127.2	OTHER	-	-
+P127.3	OTHER	-	-
+P127.4	OTHER	E	-
+P128.0	T15	-	1.5 °C in 2100
+P128.1	T15	-	1.5 °C in 2100
+P128.2	T15	-	1.5 °C in 2100
+P129.0	T2	R	A 2°C pathway with slower emission reductions
+P129.1	T15	R	A 1.5°C high-overshoot pathway
+P129.2	T15	R	1.5°C limited- or no-overshoot pathway
+P129.3	T15	R	1.5°C limited- or no-overshoot pathway
+P129.4	T15	R	1.5°C limited- or no-overshoot pathway
+P129.5	OTHER	-	-
+P129.6	T15	R	C1: 1.5ºC with no to limited overshoot
+P129.7	T15	R	C2: 1.5ºC with high overshoot
+P129.8	T2	R	C3: 2ºC 84%
+P130.0	BASE	R	-
+P130.1	OTHER	-	-
+P130.2	OTHER	-	-
+P130.3	OTHER	-	-
+P130.4	OTHER	-	-
+P130.5	OTHER	-	-
+P130.6	OTHER	-	-
+P130.7	OTHER	-	-
+P130.8	OTHER	R	-
+P130.9	OTHER	-	-
+P131.0	OTHER	-	-
+P131.1	OTHER	T	-
+P131.2	OTHER	-	-
+P131.3	OTHER	T	-
+P132.0	BASE	-	-
+P132.1	NDC	-	with NDC constraints in 2030
+P132.2	NDC	-	with NDC constraints in 2030
+P132.3	NDC	-	with NDC constraints in 2030
+P132.4	NDC	-	with NDC constraints in 2030
+P132.5	NDC	-	with NDC constraints in 2030
+P132.6	NDC	-	with NDC constraints in 2030
+P132.7	NDC	-	with NDC constraints in 2030
+P132.8	NDC	-	with NDC constraints in 2030
+P132.9	NDC	-	with NDC constraints in 2030
+P132.10	NDC	-	with NDC constraints in 2030
+P133.0	BASE	-	-
+P133.1	OTHER	-	-
+P133.2	OTHER	-	-
+P134.0	BASE	-	-
+P134.1	OTHER	-	-
+P134.2	OTHER	E	-
+P135.0	OTHER	H	-
+P135.1	BASE	-	-
+P135.2	OTHER	H	-
+P135.3	BASE	-	-
+P135.4	OTHER	-	-
+P136.0	NZ	H	net emissions of greenhouse gases drop down to zero at about 2060
+P136.1	OTHER	H	-
+P136.2	OTHER	-	-
+P136.3	OTHER	-	-
+P136.4	OTHER	-	-
+P136.5	OTHER	-	-
+P137.0	LOWF	R	-
+P137.1	OTHER	R	-
+P137.2	OTHER	R	-
+P137.3	OTHER	R	-
+P137.4	OTHER	R	-
+P137.5	OTHER	R	-
+P137.6	OTHER	R	-
+P137.7	OTHER	R	-
+P137.8	OTHER	R	-
+P137.9	OTHER	R	-
+P137.10	OTHER	R	-
+P138.0	BASE	R	-
+P138.1	OTHER	R	-
+P138.2	OTHER	R	-
+P139.0	LOWF	L	-
+P139.1	OTHER	L	-
+P139.2	OTHER	L	-
+P139.3	BASE	-	-
+P139.4	OTHER	-	-
+P139.5	OTHER	R	-
+P139.6	OTHER	R	-
+P140.0	OTHER	-	-
+P140.1	OTHER	C	-
+P140.2	OTHER	C	-
+P141.0	OTHER	E	-
+P141.1	OTHER	-	-
+P142.0	T15	-	1.5°C-compatible carbon budget
+P142.1	OTHER	-	-
+P142.2	OTHER	-	-
+P142.3	BASE	-	-
+P142.4	T15	-	SSP2-1.5C includes ambitious climate change mitigation
+P143.0	OTHER	E,C	-
+P143.1	OTHER	E,C	-
+P144.0	BASE	-	-
+P144.1	OTHER	-	-
+P144.2	OTHER	-	-
+P144.3	OTHER	-	-
+P144.4	OTHER	-	-
+P144.5	OTHER	-	-
+P144.6	OTHER	-	-
+P144.7	OTHER	-	-
+P145.0	BASE	E	-
+P145.1	OTHER	-	-
+P145.2	OTHER	-	-
+P145.3	OTHER	-	-
+P145.4	OTHER	-	-
+P145.5	OTHER	-	-
+P145.6	OTHER	E	-
+P145.7	OTHER	E	-
+P145.8	OTHER	O	-
+P145.9	OTHER	O	-
+P146.0	OTHER	-	-
+P146.1	OTHER	-	-
+P146.2	OTHER	E	-
+P146.3	OTHER	O	-
+P146.4	OTHER	E	-
+P147.0	BASE	E,T	-
+P147.1	T15	O	CO2 abatement only cannot achieve the 1.5 °C target
+P147.2	T15,NZ	E	achieves the 1.5 °C target if reaching net-zero CO2 by 2032
+P147.3	T15,NZ	E	achieves the 1.5 °C target if reaching net-zero CO2 by 2053
+P147.4	T2,NZ	-	achieves the 2 °C target if reaching net-zero CO2 by 2030
+P147.5	T2,NZ	-	achieves the 2 °C target if reaching net-zero CO2 by 2045
+P147.6	T2,NZ	-	net-zero CO2 to be achieved by 2070 without jeopardizing the 2 °C goal
+P147.7	OTHER	O	-
+P147.8	OTHER	O	-
+P147.9	OTHER	-	-
+P148.0	LOWF	T	-
+P148.1	OTHER	T	-
+P148.2	OTHER	T	-
+P148.3	OTHER	-	-
+P148.4	OTHER	T	-
+P149.0	LOWF	N	-
+P149.1	OTHER	N	-
+P149.2	OTHER	N	-
