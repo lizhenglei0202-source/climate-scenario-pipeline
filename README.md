@@ -20,7 +20,7 @@ Every value is read from the paper. A field that the paper does not state is emp
 | `extraction/` | Prepare the full text of each paper for reading, the instruction sheet given to both reading models, and the program check of the records (fields present, every quotation found in the text read) | `build_reading_packs.py`, `instruction_sheet.md`, `check_records.py` |
 | `debate/` | For papers on which the two readings differ: ruling by each of three further models, which see the two records without the names of the models that wrote them, and the majority of the three rulings | `judge.py`, `majority.py` |
 | `target_labels/` | Labelling of the scenarios of mitigation studies by policy target, with a program check of the copied evidence | `make_batches.py`, `INSTRUCTIONS.md`, `check_labels.py` |
-| `analysis/` | Tables, statistics and figures | see below |
+| `analysis/` | Tables and statistics | see below |
 
 ## Reproducing the analysis
 
@@ -31,12 +31,7 @@ python analysis/build_tables.py          # records -> one table per paper and pe
 python analysis/locate.py                # study location -> country or region, map position
 python analysis/sectors.py               # sector tags
 python analysis/merge_target_labels.py   # policy-target labels of mitigation scenarios
-python analysis/fig1_spatiotemporal.py
-python analysis/fig2_sectors.py
-python analysis/fig3_target_world.py
-python analysis/fig4_gaps.py
-python analysis/figS_workflow.py         # workflow chart
-python analysis/figS2_validation.py
+python analysis/fig3_target_world.py     # policy-target tables, reused by the scripts below, and their figure
 python analysis/numbers_all.py           # scenario generations, countries, study types
 python analysis/numbers_target_world.py  # policy targets in mitigation studies
 python analysis/numbers_target_more.py   # pledge timing, global and national studies, time horizons, outcomes
@@ -47,7 +42,7 @@ python analysis/si_tables.py             # numbers behind the supplementary tabl
 python analysis/export_excel.py          # writes the workbook from the records
 ```
 
-Intermediate tables are written to `work/` and figures to `figures/`.
+Intermediate tables are written to `work/` and the figure to `figures/`.
 
 ## Models
 
@@ -58,7 +53,7 @@ The two readings were made with Claude Opus 5.5 (Anthropic) and GPT-6.2 Astra ru
 - Every value in a record is read from the paper. A field that the paper does not state stays empty.
 - Every quotation is checked by program against the text that the model read (`extraction/check_records.py`).
 - A scenario is labelled as a policy-target scenario only when the label is supported by words copied from its record (`target_labels/check_labels.py`).
-- Policy targets and sector milestones are drawn on the figures as reference lines and are never written into a record.
+- Policy targets and sector milestones are never written into a record.
 
 ## License
 
